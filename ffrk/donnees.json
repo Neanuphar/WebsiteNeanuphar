@@ -1,6 +1,6 @@
 {
- "revision": 51,
- "maj": "2026-10-26T13:04:53.000Z",
+ "revision": 56,
+ "maj": "2026-12-10T00:49:57.000Z",
  "persos": [
   {
    "id": "guerrier-de-la-lumiere",
@@ -7142,6 +7142,545 @@
      ],
      "image": "images/yuffie/style-personnel-camouflage-eveille.webp",
      "effet": "Réservée à Yuffie. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques physiques à distance puissantes Eau + Terre + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : plafond de dégâts +1 niveau.\n• Active le mode [Materia liée II], le mode D-Éveil Ninja I [Yuffie] et la Résonance des souvenirs.\n• Yuffie n'a aucun temps d'attente pendant 1 tour.\n\nMODE D-ÉVEIL NINJA I [YUFFIE] (avant la Dual Shift)\n• Boost des compétences Ninja, effet max : moyen.\n• Les compétences Ninja se lancent 2 fois de plus.\n• Chaque compétence Ninja utilisée augmente les dégâts fatals (フェイタルダメージ) des compétences Ninja équipées par Yuffie, jusqu'à 4 paliers (5 / 10 / 15 / 20 %).\n\nDUAL SHIFT\n• Fait passer Yuffie en mode D-Éveil Ninja II [Yuffie]. Ce mode dure 1 tour, quel que soit le moment où la Dual Shift se déclenche.\n\nMODE D-ÉVEIL NINJA II [YUFFIE] (après la Dual Shift)\n• Boost des compétences Ninja, effet max : moyen.\n• Les compétences Ninja n'ont plus de temps d'attente.\n• Chaque compétence Ninja utilisée : attaque supplémentaire [D Art de l'élan].\n\nMODE [MATERIA LIÉE II] (連結マテリアモードII)\n• Si Yuffie utilise une compétence Eau ou Terre à sa prochaine action : pendant un temps, imprégnation renforcée [重式] de cet élément.\n\nATTAQUE SUPPLÉMENTAIRE : D ART DE L'ÉLAN (D躍進の術)\n• Pendant un temps : dégâts des compétences Ninja de Yuffie augmentés (effet moyen).\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Ninja de Yuffie +5 %.\n\nNE SE CUMULE PAS AVEC\nLes modes D-Éveil Ninja I et II [Yuffie] et le mode Éveil Ninja.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3."
+    }
+   ]
+  },
+  {
+   "id": "sephiroth",
+   "nom": "Sephiroth",
+   "nomJP": "セフィロス",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "tenebres",
+    "feu"
+   ],
+   "sprite": "images/sephiroth/sprite.png",
+   "capacites": [
+    {
+     "id": "c-vide",
+     "type": "初期",
+     "categorie": "physique",
+     "nomJP": "虚空",
+     "nomFR": "Vide",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth.\n\n• Attaque physique non-élémentaire sur tous les ennemis.",
+     "image": "images/sephiroth/vide.webp"
+    },
+    {
+     "id": "c-materia-noire",
+     "type": "超必殺",
+     "categorie": "physique",
+     "nomJP": "ブラックマテリア",
+     "nomFR": "Materia noire",
+     "elements": [],
+     "effet": "Réservée à Sephiroth.\n\n• 4 attaques physiques puissantes à distance sur un ennemi.\n• Chance moyenne d'infliger des dégâts continus (継続ダメージ).\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/materia-noire.webp"
+    },
+    {
+     "id": "c-eclair-aux-huit-lames",
+     "type": "Burst",
+     "categorie": "physique",
+     "nomJP": "八刀一閃",
+     "nomFR": "Éclair aux huit lames",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth.\n\nATTAQUE\n• 8 attaques physiques puissantes Ténèbres + non-élémentaire sur un ennemi.\n• Barrière (シールド) sur Sephiroth : bloque 2 attaques physiques ou magiques (sauf certaines).\n• Pendant un temps : imprégnation Ténèbres, Hâte et mode Burst.\n\nCOMPÉTENCES BURST (mode Burst)\n• Aile noire (黒翼, école Arts sombres) : attaque physique Ténèbres + non-élémentaire sur un ennemi ; plus l'attaque de Sephiroth est haute, plus il y a de coups (3 à 5).\n• Ange déchu (堕天, école Arts sombres) : 2 attaques physiques Ténèbres + non-élémentaire sur tous les ennemis, et pendant un temps, défense de Sephiroth diminuée (effet moyen) + attaque augmentée (effet moyen).\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/eclair-aux-huit-lames.webp"
+    },
+    {
+     "id": "c-reunion",
+     "type": "Burst",
+     "categorie": "physique",
+     "nomJP": "リユニオン",
+     "nomFR": "Réunion",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth.\n\nATTAQUE\n• 4 attaques physiques puissantes sur tous les ennemis.\n• Hâte, et mode Burst pendant un temps.\n\nCOMPÉTENCES BURST (mode Burst)\n• Désespoir (絶望, école Attaque physique) : 2 attaques physiques qui ignorent la défense sur un ennemi.\n• Enfer de flammes (炎獄, école Attaque physique) : 4 attaques physiques Feu + non-élémentaire sur un ennemi.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/reunion.webp"
+    },
+    {
+     "id": "c-coeur-persistant",
+     "type": "超絶",
+     "categorie": "physique",
+     "nomJP": "残心",
+     "nomFR": "Cœur persistant",
+     "elements": [
+      "tenebres"
+     ],
+     "effet": "Réservée à Sephiroth.\n\nATTAQUE\n• 15 attaques physiques à distance Ténèbres sur un ennemi.\n• Pendant un temps : imprégnation Ténèbres, et taux de critique à 50 %.\n• Active le mode EX [SOLDAT légendaire].\n\nMODE EX [SOLDAT LÉGENDAIRE] (伝説のソルジャー, pendant un temps)\n• Les attaques physiques Ténèbres de Sephiroth peuvent dépasser le plafond de dégâts.\n• Toutes les 2 compétences Ténèbres utilisées : dégâts Ténèbres augmentés au tour suivant (effet moyen).\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/coeur-persistant.webp"
+    },
+    {
+     "id": "c-pouvoir-de-jenova",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "ジェノバの力",
+     "nomFR": "Pouvoir de Jenova",
+     "elements": [],
+     "effet": "Réservée à Sephiroth. Utilisable 3 fois.\n\n• Sans temps d'attente : pendant un temps, temps d'attente de Sephiroth réduit.\n• Pendant un temps : les compétences Ténèbres de Sephiroth absorbent une partie des dégâts infligés pour le soigner (effet faible).\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/pouvoir-de-jenova.webp"
+    },
+    {
+     "id": "c-pas-eclair-posture-des-tenebres",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "縮地・闇の型",
+     "nomFR": "Pas éclair – Posture des ténèbres",
+     "elements": [
+      "tenebres"
+     ],
+     "effet": "Réservée à Sephiroth. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : imprégnation Ténèbres renforcée [重式].\n• Le temps d'attente de Sephiroth est supprimé pendant 1 tour.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.\n\nÀ VÉRIFIER : la traduction du nom (縮地 = technique de déplacement éclair).",
+     "image": "images/sephiroth/pas-eclair-posture-des-tenebres.webp"
+    },
+    {
+     "id": "c-amaterasu",
+     "type": "OFlow",
+     "categorie": "physique",
+     "nomJP": "天照",
+     "nomFR": "Amaterasu",
+     "elements": [
+      "tenebres",
+      "feu"
+     ],
+     "effet": "Réservée à Sephiroth.\n\n• Attaque physique ultra-puissante Ténèbres + Feu sur un ennemi, qui peut dépasser le plafond de dégâts.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/amaterasu.webp"
+    },
+    {
+     "id": "c-yama-flamboyant",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "焔摩天",
+     "nomFR": "Yama flamboyant",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques Feu + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Feu, et taux de critique à 100 %.\n• Pendant un temps : mode Éveil Feu, et plafond de dégâts +1 niveau.\n• Active l'état [Mode lame sanglante] (凶刃モード).\n\nMODE ÉVEIL FEU\n• Compétences Feu utilisables à l'infini.\n• Boost des compétences Feu, effet max : moyen.\n• Les compétences Feu se lancent 1 fois de plus.\n\nÉTAT [MODE LAME SANGLANTE] (凶刃モード)\n• Chaque compétence Feu utilisée déclenche l'attaque supplémentaire [Flamme maudite].\n• Le mode prend fin après 3 déclenchements de [Flamme maudite].\n\nATTAQUE SUPPLÉMENTAIRE : FLAMME MAUDITE (禍炎)\n• Attaque physique Feu + non-élémentaire sur un ennemi, qui peut dépasser le plafond de dégâts.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.\n\nÀ VÉRIFIER : les traductions de 焔摩天, 凶刃モード et 禍炎.",
+     "image": "images/sephiroth/yama-flamboyant.webp"
+    },
+    {
+     "id": "c-stigmate",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "スティグマ",
+     "nomFR": "Stigmate",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques puissantes Ténèbres + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Ténèbres.\n• Pendant un temps : mode Éveil Arts sombres, et plafond de dégâts +1 niveau.\n• Remplit 2 segments de la jauge de capacités spéciales de Sephiroth.\n\nMODE ÉVEIL ARTS SOMBRES (暗黒覚醒モード)\n• Compétences Arts sombres utilisables à l'infini.\n• Boost des compétences Arts sombres, effet max : moyen.\n• Les compétences Arts sombres se lancent 1 fois de plus.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 3).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/sephiroth/stigmate.webp"
+    },
+    {
+     "id": "c-papiyas-demon-celeste",
+     "type": "S奥義",
+     "categorie": "physique",
+     "nomJP": "天魔波旬",
+     "nomFR": "Papiyas, démon céleste",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques puissantes Ténèbres + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Ténèbres renforcée [重式] (effet fort).\n• Pendant un temps : mode Synchro, et plafond de dégâts +1 niveau.\n\nCOMPÉTENCES SYNCHRO (déclenchées par une compétence Arts sombres)\n• Terreur infernale (獄威, école Arts sombres) : 6 attaques physiques Ténèbres + non-élémentaire sur un ennemi.\n• Oubli de soi (忘我, école Arts sombres) : sans temps d'attente, taux de critique de Sephiroth à 100 % pendant 1 tour, dégâts critiques augmentés pendant 1 tour, et plafond de dégâts +8 niveaux pendant 1 tour.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1).\n\nÀ VÉRIFIER : la capture s'arrête au milieu des bonus d'entraînement, il peut manquer une ou deux lignes (et un éventuel bonus d'apprentissage). Traduction du nom (波旬 = Papiyas, démon Māra).",
+     "image": "images/sephiroth/papiyas-demon-celeste.webp"
+    },
+    {
+     "id": "c-supernova",
+     "type": "真奥義",
+     "categorie": "physique",
+     "nomJP": "スーパーノヴァ",
+     "nomFR": "Supernova",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Sephiroth. Se lance en 2 fois.\n\n1RE ACTIVATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Active l'état [Vrai arcane renforcé – Sephiroth Ténèbres].\n• Pendant un temps : imprégnation Ténèbres renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau.\n\n2E ACTIVATION : SUPERNOVA\n• 20 attaques physiques Ténèbres + non-élémentaire sur un ennemi.\n• Puis une attaque physique Ténèbres + non-élémentaire qui peut dépasser le plafond de dégâts.\n• Met fin à l'état [Vrai arcane renforcé].\n\nÉTAT [VRAI ARCANE RENFORCÉ – SEPHIROTH TÉNÈBRES]\n• Plus Sephiroth inflige de dégâts pendant cet état, plus la Supernova devient puissante et plus son plafond de dégâts monte (jusqu'à 2 paliers).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Après la 1re activation : statistiques de Sephiroth augmentées (niv. 5).\n• Temps d'attente de la 2e activation réduit (niv. 5).\n• La 2e activation consomme 1 segment de jauge en moins, débloqué au niveau d'entraînement 10.",
+     "image": "images/sephiroth/supernova.webp"
+    }
+   ]
+  },
+  {
+   "id": "cid-vii",
+   "nom": "Cid (VII)",
+   "nomJP": "シド",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "vent"
+   ],
+   "sprite": "images/cid-vii/sprite.png",
+   "capacites": [
+    {
+     "id": "c-preparatifs-d-interception-termines",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "迎撃準備完了!",
+     "nomFR": "Préparatifs d'interception terminés !",
+     "elements": [],
+     "effet": "Réservée à Cid. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Temps d'attente de Cid réduit de 3 tours.\n• Remplit 1 segment de la jauge de capacités spéciales de Cid.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/cid-vii/preparatifs-d-interception-termines.webp"
+    },
+    {
+     "id": "c-eveil-plongeon-du-dragon",
+     "type": "D覚醒",
+     "categorie": "physique",
+     "nomJP": "覚醒ドラゴンダイヴ",
+     "nomFR": "Éveil Plongeon du dragon",
+     "elements": [
+      "vent",
+      "neutre"
+     ],
+     "effet": "Réservée à Cid. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques puissantes Saut Vent + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Vent renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau.\n• Active le mode D-Éveil Vent I [Cid (VII)] et la Résonance des souvenirs.\n\nMODE D-ÉVEIL VENT I (avant la Dual Shift)\n• Boost des compétences Vent, effet max : moyen.\n• Les compétences Vent se lancent 2 fois de plus.\n• Chaque compétence Vent utilisée renforce le mode, jusqu'à 3 paliers : temps d'attente des compétences Vent équipées réduit, et taux de critique 50 / 75 / 100 %.\n\nDUAL SHIFT\n• Fait passer Cid en mode D-Éveil Vent II et retire le mode D-Éveil Vent I.\n• La durée du mode II dépend du nombre d'actions effectuées depuis le mode I : 1 ou 2 actions = 3 tours, 3 actions = 2 tours, 4 actions = 1 tour, 5 actions ou plus = icône barrée (voir À VÉRIFIER).\n\nMODE D-ÉVEIL VENT II (après la Dual Shift)\n• Plafond de dégâts +2 niveaux.\n• Boost des compétences Vent, effet max : moyen.\n• Les compétences Vent se lancent 1 fois de plus.\n• Chaque compétence Vent déclenche l'attaque supplémentaire [D Saut du vent].\n\nATTAQUE SUPPLÉMENTAIRE : D SAUT DU VENT (Dウィンドジャンプ)\n• Attaque Saut Vent + non-élémentaire sur un ennemi, sans temps en l'air, qui peut dépasser le plafond de dégâts.\n• Pendant un temps : niveau d'attaque Vent de toute l'équipe +1.\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Vent de Cid +5 %.\n\nNE SE CUMULE PAS AVEC\nLes modes D-Éveil Vent I et II [Cid (VII)] et le mode Éveil Vent.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : la 5e case du tableau des durées (icône barrée : durée illimitée ou nulle ?).",
+     "image": "images/cid-vii/eveil-plongeon-du-dragon.webp"
+    }
+   ]
+  },
+  {
+   "id": "cait-sith",
+   "nom": "Cait Sith",
+   "nomJP": "ケット・シー",
+   "serie": "VII",
+   "categorie": "magique",
+   "elements": [],
+   "sprite": "images/cait-sith/sprite.png",
+   "capacites": [
+    {
+     "id": "c-de-vii",
+     "type": "初期",
+     "categorie": "",
+     "nomJP": "ダイス[VII]",
+     "nomFR": "Dé (VII)",
+     "elements": [],
+     "effet": "Réservée à Cait Sith.\n\n• Dégâts fixes sur un ennemi, dont la puissance varie au hasard (6 paliers maximum).",
+     "image": "images/cait-sith/de-vii.webp"
+    },
+    {
+     "id": "c-danse-moogle",
+     "type": "超必殺",
+     "categorie": "soutien",
+     "nomJP": "モーグリダンス",
+     "nomFR": "Danse moogle",
+     "elements": [],
+     "effet": "Réservée à Cait Sith.\n\n• Pendant un temps : attaque, magie, défense et défense magique de tous les ennemis diminuées (effet fort).\n• Récup (リジェネ) sur toute l'équipe (effet fort).\n\nBONUS D'APPRENTISSAGE\n• Esprit +10.",
+     "image": "images/cait-sith/danse-moogle.webp"
+    },
+    {
+     "id": "c-des-du-danger",
+     "type": "超絶",
+     "categorie": "soutien",
+     "nomJP": "デンジャーダイス",
+     "nomFR": "Dés du danger",
+     "elements": [],
+     "effet": "Réservée à Cait Sith.\n\n• Pendant un temps : attaque, magie, défense et défense magique de tous les ennemis diminuées (effet fort).\n• Carapace, Blindage et Hâte sur toute l'équipe.\n\nBONUS D'APPRENTISSAGE\n• Esprit +10.",
+     "image": "images/cait-sith/des-du-danger.webp"
+    },
+    {
+     "id": "c-invocation-aleatoire",
+     "type": "超絶",
+     "categorie": "soutien",
+     "nomJP": "ランダム召喚?",
+     "nomFR": "Invocation aléatoire ?",
+     "elements": [],
+     "effet": "Réservée à Cait Sith.\n\n• Sans temps d'attente : Récup forte (リジェネガ, soins fixes de 2000 PV) sur toute l'équipe.\n• Toute l'équipe passe en état « Tenir bon » (踏みとどまる).\n• Barrière qui réduit les dégâts de la prochaine attaque reçue, jusqu'à 1 fois (effet très fort).\n\nBONUS D'APPRENTISSAGE\n• Esprit +10.",
+     "image": "images/cait-sith/invocation-aleatoire.webp"
+    },
+    {
+     "id": "c-protegeons-cette-planete",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "この星を守るんや!",
+     "nomFR": "Protégeons cette planète !",
+     "elements": [],
+     "effet": "Réservée à Cait Sith. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un court instant : défense, défense magique et esprit de tous les ennemis diminués (effet très fort).\n• Le temps d'attente de Cait Sith est supprimé pendant 1 tour.\n\nBONUS D'APPRENTISSAGE\n• Esprit +10.\n\nÀ VÉRIFIER : l'étiquette 対乾坤一擲.",
+     "image": "images/cait-sith/protegeons-cette-planete.webp"
+    },
+    {
+     "id": "c-jackpot-exaltant",
+     "type": "覚醒",
+     "categorie": "soutien",
+     "nomJP": "痛快ジャックポット",
+     "nomFR": "Jackpot exaltant",
+     "elements": [],
+     "effet": "Réservée à Cait Sith. Utilisable 1 fois.\n\nEFFET\n• Sans temps d'attente, pendant un temps : magie et esprit de toute l'équipe augmentés (effet fort).\n• Hâte.\n• Temps d'attente des attaques magiques réduit de 2 tours.\n• Pendant un temps : dégâts des attaques magiques augmentés (effet moyen).\n• Active le mode Éveil Machine à prédire (占いマシーン覚醒モード).\n\nMODE ÉVEIL MACHINE À PRÉDIRE\n• Compétences Danseuse ou Barde utilisables à l'infini.\n• Le temps d'attente des compétences Danseuse ou Barde utilisées est réduit selon leur niveau d'affinage (精錬度).\n• Chaque compétence Danseuse ou Barde utilisée déclenche l'attaque supplémentaire [Danse moogle chanceuse] (ラッキーモーグリダンス).\n\nATTAQUE SUPPLÉMENTAIRE : DANSE MOOGLE CHANCEUSE\n• Récupération automatique de toute l'équipe à chaque perte de PV (1500 PV au total),\n• ou : récupération automatique (3000 PV au total) + 1 utilisation de compétence rendue à toute l'équipe, pour l'une des deux compétences.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Statistiques de Cait Sith augmentées (niv. 1).\n• Barrière de réduction de dégâts sur Cait Sith, 1 fois (niv. 1), débloquée au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Esprit +10.\n\nÀ VÉRIFIER : ce qui décide entre les deux effets de la Danse moogle chanceuse (non précisé sur la capture).",
+     "image": "images/cait-sith/jackpot-exaltant.webp"
+    },
+    {
+     "id": "c-fille-chanceuse-miraculeuse",
+     "type": "S奥義",
+     "categorie": "soutien",
+     "nomJP": "ミラクルラッキーガール",
+     "nomFR": "Fille chanceuse miraculeuse",
+     "elements": [],
+     "effet": "Réservée à Cait Sith. Utilisable 1 fois.\n\nEFFET\n• Sans temps d'attente, pendant un temps : magie et esprit de toute l'équipe augmentés (effet fort).\n• Temps d'attente des attaques magiques réduit de 3 tours.\n• Pendant un temps : dégâts des attaques magiques augmentés (effet moyen).\n• Active le mode Synchro.\n\nCOMPÉTENCES SYNCHRO\n• Danse du bonheur (ハッピーダンス, école Danseuse ; déclenchée par une compétence Danseuse) : soigne toute l'équipe de 1500 PV, réduit le temps d'attente de Cait Sith d'1 tour, et pendant le mode Synchro ajoute 1 Machine du Salvateur (救星のマシーン) à Cait Sith (max 2).\n• Dé du plaisir (プレジャーダイス, école Barde ; déclenchée par une compétence Barde) : sans temps d'attente, déclenche [Dé du plaisir] dont l'effet dépend du nombre de Machines du Salvateur de Cait Sith (0 à 2), puis les consomme toutes.\n\nDÉ DU PLAISIR (プレジャーダイス)\n• 0 machine : récupération automatique de toute l'équipe à chaque perte de PV (1000 PV au total).\n• 1 machine : idem (1500 PV au total).\n• 2 machines : idem (2000 PV au total) + barrière de réduction de dégâts pour toute l'équipe, 1 fois (effet moyen).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Statistiques de Cait Sith augmentées (niv. 3).\n• Barrière de réduction de dégâts sur Cait Sith, 1 fois (niv. 3).",
+     "image": "images/cait-sith/fille-chanceuse-miraculeuse.webp"
+    }
+   ]
+  },
+  {
+   "id": "vincent",
+   "nom": "Vincent",
+   "nomJP": "ヴィンセント",
+   "serie": "VII",
+   "categorie": "magique",
+   "elements": [
+    "feu"
+   ],
+   "sprite": "images/vincent/sprite.png",
+   "capacites": [
+    {
+     "id": "c-tir-en-pleine-tete",
+     "type": "初期",
+     "categorie": "physique",
+     "nomJP": "ヘッドショット",
+     "nomFR": "Tir en pleine tête",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent.\n\n• 4 attaques physiques non-élémentaires à distance sur un ennemi.",
+     "image": "images/vincent/tir-en-pleine-tete.webp"
+    },
+    {
+     "id": "c-hurlement-de-la-bete",
+     "type": "超必殺",
+     "categorie": "magique",
+     "nomJP": "ビーストハウル",
+     "nomFR": "Hurlement de la bête",
+     "elements": [
+      "feu"
+     ],
+     "effet": "Réservée à Vincent.\n\n• 8 attaques magiques puissantes Feu sur un ennemi.\n• Pendant un temps : imprégnation Feu.\n\nBONUS D'APPRENTISSAGE\n• Magie +10.",
+     "image": "images/vincent/hurlement-de-la-bete.webp"
+    },
+    {
+     "id": "c-penalite-de-flammes",
+     "type": "Burst",
+     "categorie": "magique",
+     "nomJP": "フレイムペナルティ",
+     "nomFR": "Pénalité de flammes",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent.\n\nATTAQUE\n• 8 attaques puissantes Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent).\n• Pendant un temps : barrière sur toute l'équipe qui renvoie en Feu une partie des dégâts reçus à l'attaquant.\n• Hâte et mode Burst sur Vincent.\n\nCOMPÉTENCES BURST (mode Burst, école Arts sombres)\n• Chaos Rimfire (カオスリムファイア) : 4 attaques Feu + non-élémentaire à distance sur un ennemi (type selon les statistiques de Vincent).\n• Heteros Slug (ヘテロスラッグ) : 3 attaques Feu + non-élémentaire à distance sur un ennemi (type selon les statistiques de Vincent), et temps d'attente de Vincent réduit de 2 tours.\n\nBONUS D'APPRENTISSAGE\n• Attaque +5, magie +5.\n\nÀ VÉRIFIER : les noms des deux compétences Burst (transcrits du japonais).",
+     "image": "images/vincent/penalite-de-flammes.webp"
+    },
+    {
+     "id": "c-tireur-de-balles-magiques",
+     "type": "超絶",
+     "categorie": "magique",
+     "nomJP": "魔弾の射手",
+     "nomFR": "Tireur de balles magiques",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent.\n\nATTAQUE\n• 15 attaques Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent).\n• Pendant un temps : imprégnation Feu.\n• Pendant un temps : barrière de réflexion Feu sur toute l'équipe.\n• Pendant un temps : quand Vincent utilise une compétence Feu, le temps d'attente de tous les alliés de la même rangée que lui est réduit au tour suivant.\n\nBONUS D'APPRENTISSAGE\n• Attaque +5, magie +5.",
+     "image": "images/vincent/tireur-de-balles-magiques.webp"
+    },
+    {
+     "id": "c-ame-de-cerbere",
+     "type": "Chain",
+     "categorie": "soutien",
+     "nomJP": "ケルベロスソウル",
+     "nomFR": "Âme de Cerbère",
+     "elements": [
+      "feu"
+     ],
+     "effet": "Réservée à Vincent. Chaîne élémentaire (属性リミットチェイン).\n\nEFFET\n• Lance une chaîne Feu (jusqu'à 150 chaînes).\n• Élément Feu de toute l'équipe renforcé (effet fort).\n• Pendant un temps : magie de Vincent augmentée (effet fort).\n\nPENDANT LA CHAÎNE\n• Élément Feu de toute l'équipe renforcé (effet fort).\n• La chaîne avance avec les attaques Feu.\n\nBONUS D'APPRENTISSAGE\n• Attaque +5, magie +5.",
+     "image": "images/vincent/ame-de-cerbere.webp"
+    },
+    {
+     "id": "c-pouvoir-interdit",
+     "type": "閃技",
+     "categorie": "magique",
+     "nomJP": "禁忌の力",
+     "nomFR": "Pouvoir interdit",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent. Utilisable 3 fois.\n\n• Sans temps d'attente : 6 attaques Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent).\n• Pendant un temps : imprégnation Feu renforcée [重式].\n\nBONUS D'APPRENTISSAGE\n• Attaque +5, magie +5.",
+     "image": "images/vincent/pouvoir-interdit.webp"
+    },
+    {
+     "id": "c-elegie-de-cerbere",
+     "type": "閃技",
+     "categorie": "",
+     "nomJP": "ケルベロスエレジー",
+     "nomFR": "Élégie de Cerbère",
+     "elements": [
+      "feu"
+     ],
+     "effet": "Réservée à Vincent. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : résistance au Feu de l'ennemi diminuée de 2 niveaux.\n• Pendant un temps : imprégnation Feu.\n• Dégâts égaux à 99 % des PV actuels de l'ennemi, qui peuvent dépasser le plafond de dégâts.\n\nBONUS D'APPRENTISSAGE\n• Attaque +5, magie +5.",
+     "image": "images/vincent/elegie-de-cerbere.webp"
+    },
+    {
+     "id": "c-flammes-de-l-enfer",
+     "type": "覚醒",
+     "categorie": "magique",
+     "nomJP": "地獄の業火",
+     "nomFR": "Flammes de l'enfer",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques puissantes Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent).\n• Pendant un temps : imprégnation Feu.\n• Pendant un temps : mode Éveil Feu, et plafond de dégâts +1 niveau.\n• Active l'état [Bête] (ビースト状態).\n\nMODE ÉVEIL FEU\n• Compétences Feu utilisables à l'infini.\n• Boost des compétences Feu, effet max : moyen.\n• Les compétences Feu se lancent 1 fois de plus.\n\nÉTAT [BÊTE] (ビースト状態)\n• Pendant un temps : une partie des statistiques augmentée (effet moyen) et temps d'attente réduit.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Attaque +5, magie +5.",
+     "image": "images/vincent/flammes-de-l-enfer.webp"
+    },
+    {
+     "id": "c-eveil-balle-magique-cerbere",
+     "type": "D覚醒",
+     "categorie": "magique",
+     "nomJP": "覚醒魔弾・ケルベロス",
+     "nomFR": "Éveil Balle magique – Cerbère",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques puissantes Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent), avec plafond de dégâts +1 niveau.\n• Pendant un temps : attaque et esprit de Vincent augmentés (effet fort), ou magie et esprit augmentés (effet fort), selon ses statistiques.\n• Imprégnation Feu renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau.\n• Active le mode D-Éveil Feu I [Vincent] et la Résonance des souvenirs.\n\nMODE D-ÉVEIL FEU I (avant la Dual Shift)\n• Boost des compétences Feu, effet max : moyen.\n• Les compétences Feu se lancent 2 fois de plus.\n• Chaque compétence Feu utilisée renforce le mode, jusqu'à 3 paliers : temps d'attente des compétences Feu équipées réduit.\n\nDUAL SHIFT\n• Fait passer Vincent en mode D-Éveil Feu II. Ce mode dure 1 tour, quel que soit le moment où la Dual Shift se déclenche.\n\nMODE D-ÉVEIL FEU II (après la Dual Shift)\n• Boost des compétences Feu, effet max : moyen.\n• Les compétences Feu n'ont plus de temps d'attente.\n• Chaque compétence Feu utilisée donne brièvement à Vincent l'état [Chaos] (カオス状態).\n\nÉTAT [CHAOS] (カオス状態)\n• Pendant un court instant : attaque (effet fort) ou magie (effet fort) selon les statistiques de Vincent, plus défense et défense magique (effet moyen), augmentées.\n• Plafond de dégâts +1 niveau, et temps d'attente supprimé.\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Feu de Vincent +5 %.\n\nNE SE CUMULE PAS AVEC\nLes modes D-Éveil Feu I et II [Vincent] et le mode Éveil Feu.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.",
+     "image": "images/vincent/eveil-balle-magique-cerbere.webp"
+    },
+    {
+     "id": "c-entailles-de-la-bete",
+     "type": "S奥義",
+     "categorie": "magique",
+     "nomJP": "魔獣の爪痕",
+     "nomFR": "Entailles de la bête",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent).\n• Pendant un temps : imprégnation Feu renforcée [重式] (effet fort).\n• Pendant un temps : mode Synchro, et plafond de dégâts +1 niveau.\n• Active l'état [Bête].\n\nCOMPÉTENCES SYNCHRO (déclenchées par une compétence Feu, école Magie noire)\n• Danse des flammes (フレイムダンス) : 6 attaques Feu + non-élémentaire à distance sur un ennemi (type selon les statistiques de Vincent), et pendant un temps, résistance au Feu de l'ennemi diminuée d'1 niveau.\n• Feu de l'enfer (ヘルズファイア) : attaque Feu + non-élémentaire à distance sur un ennemi (type selon les statistiques de Vincent) qui peut dépasser le plafond de dégâts, et dégâts des compétences Feu de Vincent augmentés pendant 2 tours (effet moyen).\n\nÉTAT [BÊTE] (ビースト状態)\n• Pendant un temps : une partie des statistiques de Vincent augmentée (effet moyen) et temps d'attente réduit.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1).",
+     "image": "images/vincent/entailles-de-la-bete.webp"
+    },
+    {
+     "id": "c-tireur-de-balles-magiques-radieuses",
+     "type": "C神技",
+     "categorie": "magique",
+     "nomJP": "耀光魔弾の射手",
+     "nomFR": "Tireur de balles magiques radieuses",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques puissantes Feu + non-élémentaire à distance sur un ennemi (physique à distance ou magique selon les statistiques de Vincent), avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Feu renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau et mode Cristal.\n\nMODE CRISTAL (クリスタルモード)\n• Boost des compétences Feu, effet max : moyen.\n• Les compétences Feu se lancent 1 fois de plus.\n• Les compétences Feu ne décomptent pas leur nombre d'utilisations.\n• Les attaques percent la défense et la défense magique (effet moyen).\n\nFORCE DU CRISTAL I ET II (クリスタルフォース・I&II)\n• Sans temps d'attente : attaque spéciale de 6 coups Feu + non-élémentaire à distance sur un ennemi (type selon les statistiques de Vincent), avec plafond de dégâts +1 niveau.\n• Pendant un temps : résistance au Feu de l'ennemi diminuée d'1 niveau.\n• Pendant 2 tours : plafond de dégâts de Vincent +1 niveau et temps d'attente réduit de 2 tours.\n• Pendant 2 tours : les attaques percent la défense et la défense magique (effet fort), et le temps de remplissage de la jauge ATB est réduit (1 fois).\n• Force du cristal II devient utilisable après 3 actions.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.",
+     "image": "images/vincent/tireur-de-balles-magiques-radieuses.webp"
+    },
+    {
+     "id": "c-griffe-de-galian",
+     "type": "LBOF",
+     "categorie": "magique",
+     "nomJP": "ガリアンスクラッチ",
+     "nomFR": "Griffe de Galian",
+     "elements": [
+      "feu"
+     ],
+     "effet": "Réservée à Vincent. Limit Break, utilisable 1 fois.\n\nATTAQUE\n• 4 attaques ultra-puissantes Feu à distance sur un ennemi : physiques (qui ignorent la défense) ou magiques (qui ignorent la défense magique) selon les statistiques de Vincent. Taux de critique de 100 %, elles peuvent dépasser le plafond de dégâts.\n• Consomme de la jauge de Limite : la puissance dépend de la quantité de jauge consommée.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Effet de la jauge de Limite augmenté (niv. 1).\n• Temps d'attente de la Limit Break réduit (niv. 1).",
+     "image": "images/vincent/griffe-de-galian.webp"
+    },
+    {
+     "id": "c-chaos-g",
+     "type": "LBG召喚",
+     "categorie": "magique",
+     "nomJP": "Gカオス",
+     "nomFR": "Chaos G",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Vincent. Limit Break d'invocation de gardien, utilisable 1 fois.\n\nEFFET\n• Sans temps d'attente : l'équipe ne peut plus être contrôlée, et Vincent se transforme en Chaos pour un court moment.\n• Les statistiques de Chaos dépendent de la quantité de jauge de Limite consommée.\n\nCHAOS (gardien)\n• Aucune résistance ni faiblesse élémentaire.\n• Insensible à toutes les altérations d'état.\n\nCOMPÉTENCES DU GARDIEN (école Magie noire)\n• Sabre du Chaos G (Gカオスセイバー) : sans temps d'attente, 6 attaques magiques Feu + non-élémentaire sur tous les ennemis, et pendant un temps, résistance au Feu des ennemis diminuée d'1 niveau.\n• Boost du Chaos G (Gカオスブースト) : sans temps d'attente, attaque magique Feu + non-élémentaire sur tous les ennemis qui peut dépasser le plafond de dégâts ; pendant un temps, niveau d'attaque Feu de Vincent +2 ; pendant 2 tours, plafond de dégâts +1 niveau.\n\nCAPACITÉ SPÉCIALE DU GARDIEN : IMPACT DE SATAN G (Gサタンインパクト)\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• 10 attaques magiques Feu + non-élémentaire sur un ennemi, puis une qui peut dépasser le plafond de dégâts.\n• Inflige la mort instantanée.\n• Met fin à la transformation.\n\nEFFETS DONNÉS AU GARDIEN À LA TRANSFORMATION\n• Carapace, Blindage et Hâte.\n• Jauge ATB pleine au début de la transformation.\n• Pendant un temps : défense et défense magique augmentées (effet très fort).\n• Pendant un temps : imprégnation Feu renforcée [重式] (effet fort).\n• Pendant un temps : plafond de dégâts +2 niveaux.\n• État « Tenir bon » (踏みとどまる).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts augmentés (niv. 3).\n• Barrière de réduction de dégâts, 1 fois (niv. 1).",
+     "image": "images/vincent/chaos-g.webp"
+    },
+    {
+     "id": "c-super-eclair-vincent",
+     "type": "LB閃",
+     "categorie": "soutien",
+     "nomJP": "超閃[ヴィンセント]",
+     "nomFR": "Super éclair [Vincent]",
+     "elements": [],
+     "effet": "Réservée à Vincent. Limit Break, utilisable 1 fois.\n\nEFFET\n• Ne consomme pas de jauge de Limite et n'a pas de temps d'attente.\n• Pendant un temps : quand Vincent utilise une compétence Feu, attaque supplémentaire [Frappe super éclair – Vincent] (1 fois max).\n• La prochaine jauge ATB de Vincent se remplit instantanément (1 fois).\n• Remplit 1 segment de la jauge de Limite.\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE SUPER ÉCLAIR – VINCENT (超閃撃・ヴィンセント)\n• Dégâts des compétences Feu de toute l'équipe augmentés pendant 1 tour (effet moyen), et temps d'attente de toute l'équipe réduit de 1 tour.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Barrière de réduction de dégâts pour toute l'équipe, 1 fois, débloquée au niveau d'entraînement 5.",
+     "image": "images/vincent/super-eclair-vincent.webp"
+    }
+   ]
+  },
+  {
+   "id": "zack",
+   "nom": "Zack",
+   "nomJP": "ザックス",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "vent"
+   ],
+   "sprite": "images/zack/sprite.png",
+   "capacites": [
+    {
+     "id": "c-coupes-enchainees",
+     "type": "初期",
+     "categorie": "physique",
+     "nomJP": "連続斬",
+     "nomFR": "Coupes enchaînées",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Zack.\n\n• 3 attaques physiques non-élémentaires sur un ennemi, de façon aléatoire (ランダムで).\n\nÀ VÉRIFIER : le sens exact de « ランダムで ».",
+     "image": "images/zack/coupes-enchainees.webp"
+    },
+    {
+     "id": "c-ruee-violente",
+     "type": "専用",
+     "categorie": "physique",
+     "nomJP": "ハードラッシュ",
+     "nomFR": "Ruée violente",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Zack.\n\n• 8 attaques physiques non-élémentaires sur un ennemi.",
+     "image": "images/zack/ruee-violente.webp"
+    },
+    {
+     "id": "c-frappe-aerienne",
+     "type": "専用",
+     "categorie": "physique",
+     "nomJP": "エアストライク",
+     "nomFR": "Frappe aérienne",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Zack.\n\n• 3 attaques physiques non-élémentaires à distance sur tous les ennemis.\n• Forte probabilité d'annuler l'action (行動キャンセル) des ennemis.",
+     "image": "images/zack/frappe-aerienne.webp"
+    },
+    {
+     "id": "c-squat-de-la-tempete",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "ストームスクワット",
+     "nomFR": "Squat de la tempête",
+     "elements": [
+      "vent"
+     ],
+     "effet": "Réservée à Zack. Utilisable 3 fois.\n\n• Sans temps d'attente, pendant un temps : imprégnation Vent renforcée [重式].\n• Le temps d'attente de Zack est supprimé pendant 1 tour.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/zack/squat-de-la-tempete.webp"
+    },
+    {
+     "id": "c-heritage-de-la-fierte",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "誇りの継承",
+     "nomFR": "Héritage de la fierté",
+     "elements": [
+      "vent",
+      "neutre"
+     ],
+     "effet": "Réservée à Zack. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques Vent + non-élémentaire sur un ennemi.\n• Pendant un temps : dégâts des coups critiques de toute l'équipe augmentés.\n• Pendant un temps : mode Éveil Vent, et plafond de dégâts +1 niveau.\n• Toutes les 3 compétences Vent utilisées : attaque supplémentaire [Hard Blast] (ハードブラスト).\n\nMODE ÉVEIL VENT\n• Compétences Vent utilisables à l'infini.\n• Boost des compétences Vent, effet max : moyen.\n• Les compétences Vent se lancent 1 fois de plus.\n\nATTAQUE SUPPLÉMENTAIRE : HARD BLAST (ハードブラスト)\n• 6 attaques physiques Vent + non-élémentaire sur un ennemi.\n• Pendant un temps : résistance au Vent de l'ennemi diminuée d'1 niveau.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.",
+     "image": "images/zack/heritage-de-la-fierte.webp"
     }
    ]
   }
