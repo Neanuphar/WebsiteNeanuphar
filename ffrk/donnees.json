@@ -1,6 +1,6 @@
 {
- "revision": 65,
- "maj": "2026-12-10T01:38:28.000Z",
+ "revision": 66,
+ "maj": "2026-12-10T01:44:16.000Z",
  "persos": [
   {
    "id": "guerrier-de-la-lumiere",
@@ -8459,6 +8459,66 @@
      ],
      "effet": "Réservée à Rinoa. Utilisable 2 fois.\n\nATTAQUE\n• 7 attaques magiques Glace ou Terre sur un ennemi, dont l'effet dépend de l'imprégnation de Rinoa et de conditions.\n• + 3 attaques magiques Glace ou Terre pouvant dépasser le plafond de dégâts et ignorant la défense magique.\n\nSI RINOA A L'IMPRÉGNATION GLACE\n• Compétences Glace équipées dans l'équipe : 2 ou moins → plafond de dégâts +1.\n• 3 à 4 → plafond +2 et puissance accrue.\n• 5 ou plus → plafond +4 et puissance accrue.\n• 5 ou plus ET au moins 2 alliés avec l'imprégnation Glace → plafond +5 et puissance accrue.\n\nSI RINOA A L'IMPRÉGNATION TERRE\n• Mêmes paliers avec les compétences Terre équipées et les alliés imprégnés Terre.\n\n• Avec une autre imprégnation ou aucune : c'est l'effet de l'imprégnation Glace qui s'applique.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1, débloqués au niveau d'entraînement 2.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 2.\n\nÀ VÉRIFIER : « 神威 » traduit « Pouvoir divin » (même choix que pour Reno).",
      "image": "images/rinoa/pouvoir-divin-rinoa.webp"
+    }
+   ]
+  },
+  {
+   "id": "zell",
+   "nom": "Zell",
+   "nomJP": "ゼル",
+   "serie": "VIII",
+   "categorie": "physique",
+   "elements": [
+    "feu"
+   ],
+   "sprite": "images/zell/sprite.png",
+   "capacites": [
+    {
+     "id": "c-poing-en-rafale",
+     "type": "初期",
+     "categorie": "physique",
+     "nomJP": "ラッシュパンチ",
+     "nomFR": "Poing en rafale",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Zell.\n\n• 1 attaque physique non-élémentaire sur un ennemi.",
+     "image": "images/zell/poing-en-rafale.webp"
+    },
+    {
+     "id": "c-rythme-different",
+     "type": "超必殺",
+     "categorie": "physique",
+     "nomJP": "ディファレントビート",
+     "nomFR": "Rythme différent",
+     "elements": [],
+     "effet": "Réservée à Zell.\n\n• 8 puissantes attaques physiques sur un ennemi.\n• Pendant un temps : le taux de critique de Zell passe à 25 %.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/zell/rythme-different.webp"
+    },
+    {
+     "id": "c-balle-differente",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "ディファレントバレット",
+     "nomFR": "Balle différente",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Zell. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques physiques Feu + non-élémentaires sur un ennemi.\n• Pendant un temps : le taux de critique de toute l'équipe passe à 100 %.\n• Attaque (effet moyen) et défense (effet faible) de Zell augmentées.\n• Imprégnation Feu renforcée [重式].\n• Pendant un temps : mode Éveil Duel rapide ; plafond de dégâts +1.\n\nMODE ÉVEIL DUEL RAPIDE (クイックデュエル覚醒モード)\n• Utilisations des compétences de Moine illimitées.\n• Le temps d'attente des compétences de Moine utilisées est réduit selon le niveau d'affinage.\n• À chaque compétence de Moine utilisée : attaque supplémentaire [Arts rapides].\n\nATTAQUE SUPPLÉMENTAIRE : ARTS RAPIDES (ファストアーツ)\n• 6 attaques physiques Feu + non-élémentaires sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : le bas de l'écran était coupé, donc les niveaux d'entraînement qui débloquent les bonus (et d'éventuelles lignes en plus) ne sont pas indiqués.",
+     "image": "images/zell/balle-differente.webp"
+    },
+    {
+     "id": "c-roi-du-combat",
+     "type": "O奥義",
+     "categorie": "physique",
+     "nomJP": "格闘覇王",
+     "nomFR": "Roi du combat",
+     "elements": [
+      "feu"
+     ],
+     "effet": "Réservée à Zell. Utilisable 1 fois.\n\n• 3 attaques physiques Feu très puissantes, pouvant dépasser le plafond de dégâts, sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 3.\n• Consommation de jauge −1, débloquée au niveau d'entraînement 10.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/zell/roi-du-combat.webp"
     }
    ]
   }
