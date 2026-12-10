@@ -1,5 +1,5 @@
 {
- "revision": 57,
+ "revision": 58,
  "maj": "2026-12-10T01:13:35.000Z",
  "persos": [
   {
@@ -7791,6 +7791,58 @@
      ],
      "effet": "Réservée à Reno. Utilisable 2 fois.\n\nATTAQUE\n• 7 attaques Foudre à distance sur un ennemi (physique à distance ou magique selon les statistiques de Reno), dont l'effet change selon la condition.\n• Puis 3 attaques Foudre qui ignorent la défense (ou la défense magique), à distance, qui peuvent dépasser le plafond de dégâts.\n\nEFFET SELON CONDITION\n• 2 compétences Foudre équipées ou moins dans toute l'équipe : plafond de dégâts +1 niveau.\n• 3 à 4 compétences Foudre équipées : plafond de dégâts +2 niveaux et puissance augmentée.\n• 5 compétences Foudre équipées ou plus : plafond de dégâts +4 niveaux et puissance augmentée.\n• 5 compétences Foudre équipées ou plus et au moins 2 alliés avec imprégnation Foudre : plafond de dégâts +5 niveaux et puissance augmentée.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 2.\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 2.\n\nÀ VÉRIFIER : la traduction de 神威.",
      "image": "images/reno/pouvoir-divin-reno.webp"
+    }
+   ]
+  },
+  {
+   "id": "angeal",
+   "nom": "Angeal",
+   "nomJP": "アンジール",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "vent",
+    "sacre"
+   ],
+   "sprite": "images/angeal/sprite.png",
+   "capacites": [
+    {
+     "id": "c-eclairs-enchaines-angeal",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "連閃・アンジール",
+     "nomFR": "Éclairs enchaînés – Angeal",
+     "elements": [],
+     "effet": "Réservée à Angeal. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : mode Materia liée II (連結マテリアモードII).\n• Remplit 1 segment de la jauge de capacités spéciales.\n• La prochaine jauge ATB se remplit plus vite (1 fois).\n\nMODE MATERIA LIÉE II\n• À la prochaine action, utiliser une compétence Vent ou Sacré donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Attaque Vent et Sacré de Angeal augmentée, débloquée au niveau d'entraînement 5.\n• Barrière de réduction de dégâts sur Angeal, 1 fois (niv. 5), débloquée au niveau d'entraînement 10.",
+     "image": "images/angeal/eclairs-enchaines-angeal.webp"
+    },
+    {
+     "id": "c-reve-et-fierte",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "夢と誇りと",
+     "nomFR": "Rêves et fierté",
+     "elements": [
+      "vent",
+      "sacre",
+      "neutre"
+     ],
+     "effet": "Réservée à Angeal. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques Vent + Sacré + non-élémentaire sur un ennemi.\n• Pendant un temps : mode Éveil de la fierté, plafond de dégâts +1 niveau, et mode Materia liée.\n• Quand une compétence Vent ou Sacré est utilisée : barrière de réduction de dégâts pour toute l'équipe, 1 fois (effet moyen).\n• Effet supplémentaire si Cloud ou Zack fait partie de l'équipe.\n\nMODE ÉVEIL DE LA FIERTÉ (矜持覚醒モード)\n• Compétences Vent ou Sacré utilisables à l'infini.\n• Boost des compétences Vent ou Sacré, effet max : moyen.\n• Les compétences Vent ou Sacré se lancent 1 fois de plus.\n\nMODE MATERIA LIÉE (連結マテリアモード)\n• À la prochaine action, utiliser une compétence Vent ou Sacré donne, pendant un temps, l'imprégnation de l'élément correspondant.\n\nEFFET SI CLOUD OU ZACK EST DANS L'ÉQUIPE\n• Si au moins l'un des deux est présent : pendant un temps, dégâts des attaques physiques d'Angeal augmentés (effet moyen).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10.\n\nÀ VÉRIFIER : la traduction de 矜持 (fierté) dans le nom du mode.",
+     "image": "images/angeal/reve-et-fierte.webp"
+    },
+    {
+     "id": "c-grande-aile-d-expiation-polaire",
+     "type": "M神技",
+     "categorie": "physique",
+     "nomJP": "極星償いの大翼",
+     "nomFR": "Grande aile d'expiation polaire",
+     "elements": [
+      "vent",
+      "sacre",
+      "neutre"
+     ],
+     "effet": "Réservée à Angeal. Utilisable 1 fois.\n\nEFFET\n• Sans temps d'attente. Pendant un temps : mode Maître.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Barrière 万象剥離 (1 fois).\n\nMODE MAÎTRE (マスターモード)\n• Plafond de dégâts +2 niveaux.\n• Renforcement du héros (英雄強化) : 25 %.\n• Peut lancer une capacité spéciale sans consommer de jauge, et sans temps d'attente pour une capacité spéciale ou une Limit Break (1 fois max).\n• À intervalles réguliers : attaque supplémentaire [Frappe stellaire – Angeal] (5 fois max).\n• Au bout d'un certain temps : attaque Maître [Grande aile d'expiation polaire].\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE STELLAIRE – ANGEAL (星撃・アンジール)\n• 10 attaques physiques sur un ennemi : Vent + non-élémentaire ou Sacré + non-élémentaire, selon l'élément dont Angeal est imprégné.\n• Brièvement : Déprotection +1 niveau sur l'ennemi.\n• Tant que le mode Maître dure, le renforcement du héros d'Angeal augmente (5 paliers : 30 / 35 / 40 / 45 / 50 %).\n\nATTAQUE MAÎTRE : GRANDE AILE D'EXPIATION POLAIRE\n• Attaque physique Vent + Sacré + non-élémentaire sur un ennemi, avec vrai plafond de dégâts +1 niveau.\n• Brièvement : Déprotection +3 niveaux sur l'ennemi.\n• Angeal n'a aucun temps d'attente pendant 1 tour.\n• Met fin au mode Maître.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Attaque Vent et Sacré d'Angeal augmentée, débloquée au niveau d'entraînement 5.\n• Dégâts de l'attaque Maître augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : l'effet exact de la barrière 万象剥離 et du « renforcement du héros » (英雄強化) ; la traduction de 償い (expiation).",
+     "image": "images/angeal/grande-aile-d-expiation-polaire.webp"
     }
    ]
   }
