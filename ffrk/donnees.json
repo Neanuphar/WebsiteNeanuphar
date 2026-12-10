@@ -1,5 +1,5 @@
 {
- "revision": 67,
+ "revision": 68,
  "maj": "2026-12-10T01:44:17.000Z",
  "persos": [
   {
@@ -8323,6 +8323,18 @@
    ],
    "sprite": "images/rinoa/sprite.png",
    "capacites": [
+    {
+     "id": "c-canon-d-angelo",
+     "type": "初期",
+     "categorie": "magique",
+     "nomJP": "アンジェロキャノン",
+     "nomFR": "Canon d'Angelo",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa.\n\n• 1 attaque magique non-élémentaire sur un ennemi.",
+     "image": "images/rinoa/canon-d-angelo.webp"
+    },
     {
      "id": "c-valy-funerailles-glace",
      "type": "Burst",
