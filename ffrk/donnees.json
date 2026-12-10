@@ -1,5 +1,5 @@
 {
- "revision": 61,
+ "revision": 62,
  "maj": "2026-12-10T01:17:55.000Z",
  "persos": [
   {
@@ -8032,6 +8032,46 @@
      ],
      "effet": "Réservée à Shelke. Utilisable 1 fois.\n\n• Sans temps d'attente, pendant un temps : mode Maître sur Shelke.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Barrière 万象剥離 (1 fois).\n\nMODE MAÎTRE\n• Plafond de dégâts +2.\n• Renforcement du héros (25 %).\n• Utilise une capacité spéciale sans consommer de jauge ET supprime le temps d'attente d'une capacité spéciale ou d'une Limite (1 fois max).\n• À intervalles réguliers : attaque supplémentaire [Frappe stellaire – Shelke] (5 fois max).\n• Après un certain temps : attaque supplémentaire Maître [Style informel polaire – Ombre électrique].\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE STELLAIRE – SHELKE\n• 10 attaques physiques Foudre + non-élémentaires sur un ennemi.\n• Pendant peu de temps : Déprotection (1 niveau).\n• Tant que le mode Maître dure : le renforcement du héros de Shelke évolue (5 niveaux max : 30 / 35 / 40 / 45 / 50 %).\n\nATTAQUE SUPPLÉMENTAIRE MAÎTRE : STYLE INFORMEL POLAIRE – OMBRE ÉLECTRIQUE\n• Vrai plafond de dégâts +1.\n• Attaque physique Foudre + non-élémentaire sur un ennemi.\n• Pendant peu de temps : Déprotection (3 niveaux).\n• Le temps d'attente de Shelke est réduit de 1 tour.\n• Met fin au mode Maître.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Foudre de Shelke augmenté, débloqué au niveau d'entraînement 5.\n• Dégâts de l'attaque supplémentaire Maître niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : 無式 (traduit « informel ») ; 万象剥離 laissé en japonais (effet inconnu).",
      "image": "images/shelke/style-informel-polaire-ombre-electrique.webp"
+    }
+   ]
+  },
+  {
+   "id": "rude",
+   "nom": "Rude",
+   "nomJP": "ルード",
+   "serie": "VII",
+   "categorie": "mixte",
+   "elements": [
+    "terre",
+    "foudre"
+   ],
+   "sprite": "images/rude/sprite.png",
+   "capacites": [
+    {
+     "id": "c-rafale-au-sol",
+     "type": "初期",
+     "categorie": "magique",
+     "nomJP": "地走り",
+     "nomFR": "Rafale au sol",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Rude.\n\n• Attaque magique non-élémentaire sur un ennemi.",
+     "image": "images/rude/rafale-au-sol.webp"
+    },
+    {
+     "id": "c-eveil-vrai-rafale-au-sol",
+     "type": "D覚醒",
+     "categorie": "",
+     "nomJP": "覚醒真・地走り",
+     "nomFR": "Éveil vrai – Rafale au sol",
+     "elements": [
+      "terre",
+      "foudre",
+      "neutre"
+     ],
+     "effet": "Réservée à Rude. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 7 puissantes attaques Terre + Foudre + non-élémentaires à distance sur un ennemi, physiques ou magiques selon les statistiques de Rude ; plafond de dégâts +1.\n• Pendant un temps, selon les statistiques de Rude : taux de critique +50 % OU magie (effet moyen) et défense magique (effet faible) augmentées.\n• Pendant un temps : plafond de dégâts +1 ; mode Materia liée II ; mode D-Éveil – Lunettes de soleil taciturnes I [Rude] et [Résonance des souvenirs].\n\nDUAL SHIFT (デュアルシフト)\n• Avant : mode D-Éveil – Lunettes de soleil taciturnes I [Rude] :\n  – boost des compétences Terre ou Foudre (effet moyen max) ;\n  – les compétences Terre ou Foudre sont lancées 2 fois de plus ;\n  – à chaque compétence Terre ou Foudre utilisée, l'effet augmente : temps d'attente des compétences Terre ou Foudre équipées réduit (3 niveaux max).\n• Après : mode D-Éveil – Lunettes de soleil taciturnes II [Rude] :\n  – boost des compétences Terre ou Foudre (effet moyen max) ;\n  – à chaque compétence Terre ou Foudre : attaque supplémentaire [D Nous sommes des Turks].\n• Le mode II dure 1 tour quelle que soit l'action de bascule (1 à 5 actions après le mode I : toujours 1 tour).\n• Modes de la même catégorie : II, I, et mode Éveil – Lunettes de soleil taciturnes.\n\nMODE MATERIA LIÉE II\n• À la prochaine action, utiliser une compétence Terre ou Foudre donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nATTAQUE SUPPLÉMENTAIRE : D NOUS SOMMES DES TURKS\n• Pendant 1 tour : dégâts Feu, Foudre ou Terre de Rude, Reno et Elena augmentés (effet fort) ; plafond de dégâts de Rude +1 pendant 1 tour.\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Terre ou Foudre de Rude +5 %.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente niv. 1 (déjà débloqué).\n• Dégâts niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : noms des modes (寡黙なサングラス = « lunettes de soleil taciturnes »). Les « … Kai » et le nom 地走り (« Rafale au sol ») sont des traductions de sens.",
+     "image": "images/rude/eveil-vrai-rafale-au-sol.webp"
     }
    ]
   }
