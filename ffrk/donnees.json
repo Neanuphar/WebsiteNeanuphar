@@ -1,5 +1,5 @@
 {
- "revision": 60,
+ "revision": 61,
  "maj": "2026-12-10T01:17:55.000Z",
  "persos": [
   {
@@ -7981,6 +7981,57 @@
      ],
      "effet": "Réservée à Rufus. Utilisable 1 fois.\n\n• Sans temps d'attente, pendant un temps : tous les alliés reçoivent le mode Acquisition – Rufus (習得モード・ルーファウス) : leurs dégâts Ténèbres augmentent de 5 %.\n• Rufus reçoit le mode Maître.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Barrière 万象剥離 (1 fois).\n\nMODE MAÎTRE\n• Plafond de dégâts +4.\n• Utilise une capacité spéciale sans consommer de jauge ET supprime le temps d'attente d'une capacité spéciale ou d'une Limite (1 fois max).\n• À intervalles réguliers : attaque supplémentaire [Frappe stellaire – Rufus] (5 fois max).\n• Après un certain temps : attaque supplémentaire Maître [Abîme déchaîné polaire].\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE STELLAIRE – RUFUS\n• 10 attaques physiques Ténèbres + non-élémentaires à distance sur un ennemi.\n• Le bonus de dégâts Ténèbres des alliés ayant le mode Acquisition augmente (5 niveaux : 10 / 15 / 20 / 25 / 30 %).\n\nATTAQUE SUPPLÉMENTAIRE MAÎTRE : ABÎME DÉCHAÎNÉ POLAIRE\n• Vrai plafond de dégâts +1.\n• Attaque physique Ténèbres + non-élémentaire à distance.\n• Pendant 1 tour : dégâts Ténèbres de tous les alliés +30 %.\n• Met fin au mode Maître.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Ténèbres de Rufus augmenté, débloqué au niveau d'entraînement 5.\n• Dégâts de l'attaque supplémentaire Maître niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : 万象剥離 laissé en japonais (effet inconnu).",
      "image": "images/rufus/abime-dechaine-polaire.webp"
+    }
+   ]
+  },
+  {
+   "id": "shelke",
+   "nom": "Shelke",
+   "nomJP": "シェルク",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "foudre"
+   ],
+   "sprite": "images/shelke/sprite.png",
+   "capacites": [
+    {
+     "id": "c-estoc-rapide",
+     "type": "初期",
+     "categorie": "physique",
+     "nomJP": "高速突き",
+     "nomFR": "Estoc rapide",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Shelke.\n\n• 3 attaques physiques non-élémentaires sur un ennemi.",
+     "image": "images/shelke/estoc-rapide.webp"
+    },
+    {
+     "id": "c-ruee-electrique",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "エレクトリックラッシュ",
+     "nomFR": "Ruée électrique",
+     "elements": [
+      "foudre",
+      "neutre"
+     ],
+     "effet": "Réservée à Shelke. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• Sans temps d'attente : 15 attaques physiques Foudre + non-élémentaires sur un ennemi.\n• Pendant un temps : attaque et esprit de toute l'équipe (effet moyen), défense et défense magique (effet faible) augmentés.\n• Shelke reçoit le mode Éveil de la foudre ; plafond de dégâts +1.\n• Effet supplémentaire selon le nombre d'alliés « Guerrier I » (戦士I) en vie.\n\nMODE ÉVEIL DE LA FOUDRE\n• Utilisations des compétences Foudre illimitées.\n• Boost des compétences Foudre (effet moyen max).\n• Les compétences Foudre sont lancées 1 fois de plus.\n\nSELON LES ALLIÉS « GUERRIER I » EN VIE\n• 0 à 3 : pendant un temps, niveau d'attaque de tous les éléments de l'équipe +1.\n• 4 ou plus : pendant un temps, niveau d'attaque de tous les éléments de l'équipe +3.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Statistiques de Shelke niv. 1, débloquées au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : « 戦士I » (sens exact) ; étiquette 対ウェポンブレイク・攻 affichée sur la capacité (non traduite).",
+     "image": "images/shelke/ruee-electrique.webp"
+    },
+    {
+     "id": "c-style-informel-polaire-ombre-electrique",
+     "type": "M神技",
+     "categorie": "physique",
+     "nomJP": "極星無式・電影",
+     "nomFR": "Style informel polaire – Ombre électrique",
+     "elements": [
+      "foudre",
+      "neutre"
+     ],
+     "effet": "Réservée à Shelke. Utilisable 1 fois.\n\n• Sans temps d'attente, pendant un temps : mode Maître sur Shelke.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Barrière 万象剥離 (1 fois).\n\nMODE MAÎTRE\n• Plafond de dégâts +2.\n• Renforcement du héros (25 %).\n• Utilise une capacité spéciale sans consommer de jauge ET supprime le temps d'attente d'une capacité spéciale ou d'une Limite (1 fois max).\n• À intervalles réguliers : attaque supplémentaire [Frappe stellaire – Shelke] (5 fois max).\n• Après un certain temps : attaque supplémentaire Maître [Style informel polaire – Ombre électrique].\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE STELLAIRE – SHELKE\n• 10 attaques physiques Foudre + non-élémentaires sur un ennemi.\n• Pendant peu de temps : Déprotection (1 niveau).\n• Tant que le mode Maître dure : le renforcement du héros de Shelke évolue (5 niveaux max : 30 / 35 / 40 / 45 / 50 %).\n\nATTAQUE SUPPLÉMENTAIRE MAÎTRE : STYLE INFORMEL POLAIRE – OMBRE ÉLECTRIQUE\n• Vrai plafond de dégâts +1.\n• Attaque physique Foudre + non-élémentaire sur un ennemi.\n• Pendant peu de temps : Déprotection (3 niveaux).\n• Le temps d'attente de Shelke est réduit de 1 tour.\n• Met fin au mode Maître.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Foudre de Shelke augmenté, débloqué au niveau d'entraînement 5.\n• Dégâts de l'attaque supplémentaire Maître niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : 無式 (traduit « informel ») ; 万象剥離 laissé en japonais (effet inconnu).",
+     "image": "images/shelke/style-informel-polaire-ombre-electrique.webp"
     }
    ]
   }
