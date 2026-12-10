@@ -1,6 +1,6 @@
 {
- "revision": 63,
- "maj": "2026-12-10T01:17:55.000Z",
+ "revision": 64,
+ "maj": "2026-12-10T01:38:28.000Z",
  "persos": [
   {
    "id": "guerrier-de-la-lumiere",
@@ -8110,6 +8110,204 @@
      ],
      "effet": "Réservée à Elena. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 puissantes attaques physiques Feu + Foudre + non-élémentaires à distance sur un ennemi.\n• Pendant un temps : mode Éveil – Turk débutant sur Elena ; plafond de dégâts +1 ; temps d'attente supprimé (1 tour) ; modes Materia liée et Ruky.\n\nMODE ÉVEIL – TURK DÉBUTANT\n• Utilisations des compétences Feu ou Foudre illimitées.\n• Boost des compétences Feu ou Foudre (effet moyen max).\n• Les compétences Feu ou Foudre sont lancées 1 fois de plus.\n\nMODE MATERIA LIÉE\n• À la prochaine action, utiliser une compétence Feu ou Foudre donne, pendant un temps, l'imprégnation de l'élément correspondant.\n\nMODE RUKY (ルーキーモード)\n• Chaque fois qu'un allié autre qu'Elena utilise une compétence Feu ou Foudre : Elena lance l'attaque supplémentaire [Combo des Turks].\n• Le mode prend fin après 6 déclenchements.\n\nATTAQUE SUPPLÉMENTAIRE : COMBO DES TURKS\n• 3 attaques physiques Feu + Foudre + non-élémentaires à distance sur un ennemi.\n• Pendant peu de temps : résistance Feu et Foudre de l'ennemi −1 niveau.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : « ルーキーモード » traduit « mode Ruky » (mode « Débutant » ?).",
      "image": "images/elena/turk-digne-de-ce-nom.webp"
+    }
+   ]
+  },
+  {
+   "id": "squall",
+   "nom": "Squall",
+   "nomJP": "スコール",
+   "serie": "VIII",
+   "categorie": "physique",
+   "elements": [
+    "glace",
+    "feu"
+   ],
+   "sprite": "images/squall/sprite.png",
+   "capacites": [
+    {
+     "id": "c-renzokuken",
+     "type": "初期",
+     "categorie": "physique",
+     "nomJP": "連続剣",
+     "nomFR": "Renzokuken",
+     "elements": [
+      "neutre"
+     ],
+     "effet": "Réservée à Squall.\n\n• 3 attaques physiques non-élémentaires sur un ennemi.",
+     "image": "images/squall/renzokuken.webp"
+    },
+    {
+     "id": "c-combo-magique",
+     "type": "専用",
+     "categorie": "physique",
+     "nomJP": "魔法連撃",
+     "nomFR": "Combo magique",
+     "elements": [
+      "glace"
+     ],
+     "effet": "Réservée à Squall.\n\n• 5 attaques physiques Glace à distance sur un ennemi.\n• Pendant un temps : imprégnation Glace.",
+     "image": "images/squall/combo-magique.webp"
+    },
+    {
+     "id": "c-lame-glaciale",
+     "type": "Burst",
+     "categorie": "physique",
+     "nomJP": "冷刃",
+     "nomFR": "Lame glaciale",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall.\n\nATTAQUE / EFFET\n• 8 puissantes attaques physiques Glace + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Glace, Hâte et mode Burst.\n\nCOMPÉTENCES BURST (école Magilame)\n• Absorption et Junction (ドロー&ジャンクション) : 2 attaques physiques Glace + non-élémentaires sur un ennemi ; tant que le mode Burst dure, Squall reçoit l'état Junction qui monte d'un niveau (3 max).\n• Rugissement du lion (レーヴェ・ロアー) : attaque physique Glace + non-élémentaire sur un ennemi dont le nombre de coups, la puissance et le taux de critique dépendent du niveau de Junction (4 à 7 coups).\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : noms des compétences Burst traduits à partir du japonais.",
+     "image": "images/squall/lame-glaciale.webp"
+    },
+    {
+     "id": "c-croc-du-destin",
+     "type": "超絶",
+     "categorie": "physique",
+     "nomJP": "フェイテッド・ファング",
+     "nomFR": "Croc du destin",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall.\n\nATTAQUE / EFFET\n• 10 attaques physiques Feu + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Feu ; mode EX [Cœur du lion !] (獅子の心!).\n• Pendant un temps : à chaque compétence Magilame utilisée, le temps d'attente et le taux de critique de Squall évoluent (3 niveaux max).\n• Attaque supplémentaire [Renzokuken – Croc de feu] (連続剣・炎牙) : 5 attaques physiques Feu + non-élémentaires sur un ennemi.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : « 獅子の心 » traduit « Cœur du lion ».",
+     "image": "images/squall/croc-du-destin.webp"
+    },
+    {
+     "id": "c-double-junction",
+     "type": "超絶",
+     "categorie": "physique",
+     "nomJP": "ダブルジャンクション",
+     "nomFR": "Double Junction",
+     "elements": [
+      "glace",
+      "feu"
+     ],
+     "effet": "Réservée à Squall.\n\nATTAQUE / EFFET\n• 10 puissantes attaques physiques Glace + Feu sur un ennemi.\n• Pendant un temps : temps d'attente de Squall réduit ; les dégâts des compétences Magilame augmentent selon le nombre de compétences Magilame Glace ou Feu lancées (effet très fort max).\n• Squall passe en mode Brave et son niveau Brave passe à 2.\n\nCOMPÉTENCE BRAVE (école Magilame) : CROC DOUBLE (デュアルファング)\n• Niv. 0 : attaque physique Glace + Feu sur un ennemi.\n• Niv. 1 à 3 : même attaque, pouvant dépasser le plafond de dégâts.\n• Le niveau Brave augmente à chaque compétence Magilame utilisée.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/double-junction.webp"
+    },
+    {
+     "id": "c-aura-explosive",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "ブラスティングオーラ",
+     "nomFR": "Aura explosive",
+     "elements": [],
+     "effet": "Réservée à Squall. Utilisable 3 fois.\n\n• Sans temps d'attente, pendant un temps : imprégnation Glace renforcée [重式] sur Squall.\n• Le temps d'attente de Squall est réduit de 2 tours.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/aura-explosive.webp"
+    },
+    {
+     "id": "c-force-explosive",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "ブラスティングフォース",
+     "nomFR": "Force explosive",
+     "elements": [],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : imprégnation Glace renforcée [重式] sur Squall.\n• Le temps d'attente de Squall est réduit de 1 tour.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/force-explosive.webp"
+    },
+    {
+     "id": "c-force-du-lion",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "ライオンフォース",
+     "nomFR": "Force du lion",
+     "elements": [],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Le temps d'attente de Squall est réduit de 3 tours.\n• Remplit 1 segment de la jauge de capacités spéciales de Squall.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/force-du-lion.webp"
+    },
+    {
+     "id": "c-fin-du-gel",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "エンドオブフリーズ",
+     "nomFR": "Fin du gel",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 puissantes attaques physiques Glace + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Glace.\n• Pendant un temps : mode Éveil de glace ; plafond de dégâts +1 ; temps d'attente réduit.\n• À la fin du mode Éveil de glace : attaque supplémentaire [Gel explosif] (ブラスティングフリーズ).\n\nMODE ÉVEIL DE GLACE\n• Utilisations des compétences Glace illimitées.\n• Boost des compétences Glace (effet moyen max).\n• Les compétences Glace sont lancées 1 fois de plus.\n\nATTAQUE SUPPLÉMENTAIRE : GEL EXPLOSIF\n• Effet sur 3 niveaux selon le nombre de compétences Glace utilisées pendant le mode Éveil :\n  – niveau 1 : 10 attaques physiques Glace + non-élémentaires, 10 % de critique ;\n  – niveau 2 : idem, 30 % de critique ;\n  – niveau 3 : idem, 50 % de critique, + attaque physique Glace + non-élémentaire pouvant dépasser le plafond de dégâts.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/fin-du-gel.webp"
+    },
+    {
+     "id": "c-tirage-explosif",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "ブラスティングドロー",
+     "nomFR": "Tirage explosif",
+     "elements": [
+      "glace",
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques physiques Glace + Feu + non-élémentaires sur un ennemi.\n• Pendant un temps : attaque (effet moyen) et défense (effet faible) de Squall augmentées.\n• Pendant un temps : mode Éveil du lion ; plafond de dégâts +1 ; mode Tirage-échange II (スイッチドローモードII) ; dégâts des compétences Magilame augmentés (effet moyen).\n\nMODE ÉVEIL DU LION\n• Utilisations des compétences Glace ou Feu illimitées.\n• Le temps d'attente des compétences Glace ou Feu utilisées est réduit selon le niveau d'affinage.\n• Toutes les 2 compétences Glace ou Feu : attaque supplémentaire [Tirage et Stock] (ドロー&ストック).\n\nMODE TIRAGE-ÉCHANGE II\n• À la prochaine action, utiliser une compétence Glace ou Feu donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nATTAQUE SUPPLÉMENTAIRE : TIRAGE ET STOCK\n• Attaque physique Glace + Feu + non-élémentaire pouvant dépasser le plafond de dégâts sur un ennemi.\n• Pendant un temps : niveau d'attaque Glace et Feu de Squall +1.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/tirage-explosif.webp"
+    },
+    {
+     "id": "c-croix-du-coeur",
+     "type": "S奥義",
+     "categorie": "physique",
+     "nomJP": "クロスオブハート",
+     "nomFR": "Croix du cœur",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques physiques Glace + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Glace renforcée [重式] (effet fort) ; mode Synchro ; plafond de dégâts +1.\n• Toutes les 2 compétences Synchro utilisées : attaque supplémentaire [Lame poursuivante] selon la compétence Synchro.\n\nCOMPÉTENCES SYNCHRO (école Magilame, condition : compétence Glace)\n• Renzokuken – Tranche de glace (連続剣・氷斬) : 6 attaques physiques Glace + non-élémentaires sur un ennemi ; dégâts des compétences Magilame de Squall augmentés pendant 1 tour (effet moyen).\n• Renzokuken – Onde de glace (連続剣・氷波) : 3 attaques physiques Glace + non-élémentaires sur tous les ennemis ; mêmes bonus.\n\nATTAQUE SUPPLÉMENTAIRE : LAME POURSUIVANTE (チェイスブレード)\n• Effet selon la compétence Synchro utilisée :\n  – après Tranche de glace : [Lame poursuivante – Coupe de glace] (追撃剣・氷断) : attaque physique Glace + non-élémentaire pouvant dépasser le plafond sur un ennemi ; le temps d'attente des compétences Magilame du tour suivant est réduit.\n  – après Onde de glace : [Lame poursuivante – Bloc de glace] (追撃剣・氷塊) : 4 attaques physiques Glace + non-élémentaires sur tous les ennemis ; même réduction du temps d'attente.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1.\n\nÀ VÉRIFIER : noms des compétences Synchro et des attaques supplémentaires traduits à partir du japonais.",
+     "image": "images/squall/croix-du-coeur.webp"
+    },
+    {
+     "id": "c-flamme-du-destin",
+     "type": "S奥義",
+     "categorie": "physique",
+     "nomJP": "フェイテッド・フレイム",
+     "nomFR": "Flamme du destin",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques physiques Feu + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Feu renforcée [重式] (effet fort) ; mode Synchro ; plafond de dégâts +1.\n• Mode Dernier recours – Âme du lion (起死回生モード・獅子の魂).\n\nMODE DERNIER RECOURS – ÂME DU LION\n• Quand les PV de Squall deviennent bas : la prochaine jauge ATB se remplit instantanément (1 fois), le temps d'attente est réduit de 1 tour, Squall reçoit l'état Aura rouge, puis le mode prend fin.\n\nCOMPÉTENCES SYNCHRO (école Magilame, condition : compétence Feu)\n• Renzokuken – Extension (連続剣エクステンド) : attaque physique Feu + non-élémentaire sur un ennemi, dont le nombre de coups dépend de l'état Aura rouge : 6 coups, ou 10 coups + temps d'attente −1 tour + fin de l'Aura rouge si Squall l'a.\n• Séparation flamboyante (ブレイズディバイド) : 3 attaques physiques Feu + non-élémentaires sur un ennemi ; dégâts des compétences Feu de Squall +1 tour (effet fort) ; tant que le mode Synchro dure, Squall reçoit l'état Aura rouge.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1.\n\nÀ VÉRIFIER : « レッドオーラ » traduit « Aura rouge » ; noms des compétences Synchro traduits à partir du japonais.",
+     "image": "images/squall/flamme-du-destin.webp"
+    },
+    {
+     "id": "c-drive-explosif",
+     "type": "O奥義",
+     "categorie": "physique",
+     "nomJP": "ブラスティングドライヴ",
+     "nomFR": "Drive explosif",
+     "elements": [
+      "glace"
+     ],
+     "effet": "Réservée à Squall. Utilisable 1 fois.\n\n• 3 attaques physiques Glace très puissantes, pouvant dépasser le plafond de dégâts, sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Consommation de jauge −1, débloquée au niveau d'entraînement 10.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/squall/drive-explosif.webp"
+    },
+    {
+     "id": "c-fin-du-coeur",
+     "type": "真奥義",
+     "categorie": "physique",
+     "nomJP": "エンドオブハート",
+     "nomFR": "Fin du cœur",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall. Utilisable 2 fois.\n\n1RE UTILISATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Sans consommer de jauge ni temps d'attente : Squall reçoit l'état [Vrai arcane renforcé – Squall Glace].\n• Pendant un temps : imprégnation Glace renforcée [重式] ; plafond de dégâts +1.\n\n2E UTILISATION : FIN DU CŒUR\n• 20 attaques physiques Glace + non-élémentaires sur un ennemi.\n• Attaque physique Glace + non-élémentaire pouvant dépasser le plafond de dégâts.\n• Retire l'état [Vrai arcane renforcé – Squall Glace].\n\nÉTAT : VRAI ARCANE RENFORCÉ – SQUALL GLACE\n• Selon les dégâts infligés pendant l'état, la puissance et le plafond de dégâts de [Fin du cœur] augmentent (2 niveaux max).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Statistiques de Squall niv. 1 après la 1re utilisation.\n• Temps d'attente de la 2e utilisation niv. 1.\n• Consommation de jauge de la 2e utilisation −1, débloquée au niveau d'entraînement 10.",
+     "image": "images/squall/fin-du-coeur.webp"
+    },
+    {
+     "id": "c-dj-supreme",
+     "type": "真奥義",
+     "categorie": "physique",
+     "nomJP": "D&ジャンクション・極",
+     "nomFR": "D&Junction suprême",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Squall. Utilisable 2 fois.\n\n1RE UTILISATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Sans consommer de jauge ni temps d'attente : Squall reçoit l'état [Vrai arcane renforcé – Squall Feu].\n• Pendant un temps : imprégnation Feu renforcée [重式] ; plafond de dégâts +1.\n\n2E UTILISATION : D&JUNCTION SUPRÊME\n• 20 attaques physiques Feu + non-élémentaires sur un ennemi.\n• Attaque physique Feu + non-élémentaire pouvant dépasser le plafond de dégâts.\n• Retire l'état [Vrai arcane renforcé – Squall Feu].\n\nÉTAT : VRAI ARCANE RENFORCÉ – SQUALL FEU\n• Selon les dégâts infligés pendant l'état, la puissance et le plafond de dégâts de [D&Junction suprême] augmentent (2 niveaux max).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Statistiques de Squall niv. 1 après la 1re utilisation.\n• Temps d'attente de la 2e utilisation niv. 1.\n• Consommation de jauge de la 2e utilisation −1, débloquée au niveau d'entraînement 10.",
+     "image": "images/squall/dj-supreme.webp"
     }
    ]
   }
