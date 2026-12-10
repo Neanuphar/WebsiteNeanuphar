@@ -1,5 +1,5 @@
 {
- "revision": 62,
+ "revision": 63,
  "maj": "2026-12-10T01:17:55.000Z",
  "persos": [
   {
@@ -8072,6 +8072,44 @@
      ],
      "effet": "Réservée à Rude. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 7 puissantes attaques Terre + Foudre + non-élémentaires à distance sur un ennemi, physiques ou magiques selon les statistiques de Rude ; plafond de dégâts +1.\n• Pendant un temps, selon les statistiques de Rude : taux de critique +50 % OU magie (effet moyen) et défense magique (effet faible) augmentées.\n• Pendant un temps : plafond de dégâts +1 ; mode Materia liée II ; mode D-Éveil – Lunettes de soleil taciturnes I [Rude] et [Résonance des souvenirs].\n\nDUAL SHIFT (デュアルシフト)\n• Avant : mode D-Éveil – Lunettes de soleil taciturnes I [Rude] :\n  – boost des compétences Terre ou Foudre (effet moyen max) ;\n  – les compétences Terre ou Foudre sont lancées 2 fois de plus ;\n  – à chaque compétence Terre ou Foudre utilisée, l'effet augmente : temps d'attente des compétences Terre ou Foudre équipées réduit (3 niveaux max).\n• Après : mode D-Éveil – Lunettes de soleil taciturnes II [Rude] :\n  – boost des compétences Terre ou Foudre (effet moyen max) ;\n  – à chaque compétence Terre ou Foudre : attaque supplémentaire [D Nous sommes des Turks].\n• Le mode II dure 1 tour quelle que soit l'action de bascule (1 à 5 actions après le mode I : toujours 1 tour).\n• Modes de la même catégorie : II, I, et mode Éveil – Lunettes de soleil taciturnes.\n\nMODE MATERIA LIÉE II\n• À la prochaine action, utiliser une compétence Terre ou Foudre donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nATTAQUE SUPPLÉMENTAIRE : D NOUS SOMMES DES TURKS\n• Pendant 1 tour : dégâts Feu, Foudre ou Terre de Rude, Reno et Elena augmentés (effet fort) ; plafond de dégâts de Rude +1 pendant 1 tour.\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Terre ou Foudre de Rude +5 %.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente niv. 1 (déjà débloqué).\n• Dégâts niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : noms des modes (寡黙なサングラス = « lunettes de soleil taciturnes »). Les « … Kai » et le nom 地走り (« Rafale au sol ») sont des traductions de sens.",
      "image": "images/rude/eveil-vrai-rafale-au-sol.webp"
+    }
+   ]
+  },
+  {
+   "id": "elena",
+   "nom": "Elena",
+   "nomJP": "イリーナ",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "feu",
+    "foudre"
+   ],
+   "sprite": "images/elena/sprite.png",
+   "capacites": [
+    {
+     "id": "c-bombe-speciale",
+     "type": "超絶",
+     "categorie": "soutien",
+     "nomJP": "スペシャルボム",
+     "nomFR": "Bombe spéciale",
+     "elements": [],
+     "effet": "Réservée à Elena.\n\n• Pendant un temps : attaque de toute l'équipe (effet moyen) et défense magique (effet faible) augmentées ; taux de critique de l'équipe porté à 50 % ; Hâte.\n• Pendant un temps : chaque fois qu'Elena utilise 2 compétences Feu, attaque supplémentaire [Balle de Turk] (タークスバレット) : la résistance Feu d'un ennemi baisse de 1 niveau.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : durée et sens exact de [Balle de Turk].",
+     "image": "images/elena/bombe-speciale.webp"
+    },
+    {
+     "id": "c-turk-digne-de-ce-nom",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "立派なタークス",
+     "nomFR": "Un Turk digne de ce nom",
+     "elements": [
+      "feu",
+      "foudre",
+      "neutre"
+     ],
+     "effet": "Réservée à Elena. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 puissantes attaques physiques Feu + Foudre + non-élémentaires à distance sur un ennemi.\n• Pendant un temps : mode Éveil – Turk débutant sur Elena ; plafond de dégâts +1 ; temps d'attente supprimé (1 tour) ; modes Materia liée et Ruky.\n\nMODE ÉVEIL – TURK DÉBUTANT\n• Utilisations des compétences Feu ou Foudre illimitées.\n• Boost des compétences Feu ou Foudre (effet moyen max).\n• Les compétences Feu ou Foudre sont lancées 1 fois de plus.\n\nMODE MATERIA LIÉE\n• À la prochaine action, utiliser une compétence Feu ou Foudre donne, pendant un temps, l'imprégnation de l'élément correspondant.\n\nMODE RUKY (ルーキーモード)\n• Chaque fois qu'un allié autre qu'Elena utilise une compétence Feu ou Foudre : Elena lance l'attaque supplémentaire [Combo des Turks].\n• Le mode prend fin après 6 déclenchements.\n\nATTAQUE SUPPLÉMENTAIRE : COMBO DES TURKS\n• 3 attaques physiques Feu + Foudre + non-élémentaires à distance sur un ennemi.\n• Pendant peu de temps : résistance Feu et Foudre de l'ennemi −1 niveau.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : « ルーキーモード » traduit « mode Ruky » (mode « Débutant » ?).",
+     "image": "images/elena/turk-digne-de-ce-nom.webp"
     }
    ]
   }
