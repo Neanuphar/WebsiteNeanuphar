@@ -1,5 +1,5 @@
 {
- "revision": 59,
+ "revision": 60,
  "maj": "2026-12-10T01:17:55.000Z",
  "persos": [
   {
@@ -7863,6 +7863,124 @@
      ],
      "effet": "Réservée à Angeal. Utilisable 1 fois.\n\nEFFET\n• Sans temps d'attente. Pendant un temps : mode Maître.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Barrière 万象剥離 (1 fois).\n\nMODE MAÎTRE (マスターモード)\n• Plafond de dégâts +2 niveaux.\n• Renforcement du héros (英雄強化) : 25 %.\n• Peut lancer une capacité spéciale sans consommer de jauge, et sans temps d'attente pour une capacité spéciale ou une Limit Break (1 fois max).\n• À intervalles réguliers : attaque supplémentaire [Frappe stellaire – Angeal] (5 fois max).\n• Au bout d'un certain temps : attaque Maître [Grande aile d'expiation polaire].\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE STELLAIRE – ANGEAL (星撃・アンジール)\n• 10 attaques physiques sur un ennemi : Vent + non-élémentaire ou Sacré + non-élémentaire, selon l'élément dont Angeal est imprégné.\n• Brièvement : Déprotection +1 niveau sur l'ennemi.\n• Tant que le mode Maître dure, le renforcement du héros d'Angeal augmente (5 paliers : 30 / 35 / 40 / 45 / 50 %).\n\nATTAQUE MAÎTRE : GRANDE AILE D'EXPIATION POLAIRE\n• Attaque physique Vent + Sacré + non-élémentaire sur un ennemi, avec vrai plafond de dégâts +1 niveau.\n• Brièvement : Déprotection +3 niveaux sur l'ennemi.\n• Angeal n'a aucun temps d'attente pendant 1 tour.\n• Met fin au mode Maître.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Attaque Vent et Sacré d'Angeal augmentée, débloquée au niveau d'entraînement 5.\n• Dégâts de l'attaque Maître augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : l'effet exact de la barrière 万象剥離 et du « renforcement du héros » (英雄強化) ; la traduction de 償い (expiation).",
      "image": "images/angeal/grande-aile-d-expiation-polaire.webp"
+    }
+   ]
+  },
+  {
+   "id": "rufus",
+   "nom": "Rufus",
+   "nomJP": "ルーファウス",
+   "serie": "VII",
+   "categorie": "physique",
+   "elements": [
+    "tenebres"
+   ],
+   "sprite": "images/rufus/sprite.png",
+   "capacites": [
+    {
+     "id": "c-raffinement-du-president",
+     "type": "初期",
+     "categorie": "soutien",
+     "nomJP": "プレジデントの嗜み",
+     "nomFR": "Raffinement du Président",
+     "elements": [],
+     "effet": "Réservée à Rufus.\n\n• Rufus reçoit Carapace et Blindage.\n\nÀ VÉRIFIER : 嗜み traduit par « raffinement ».",
+     "image": "images/rufus/raffinement-du-president.webp"
+    },
+    {
+     "id": "c-ricanement-du-president",
+     "type": "Burst",
+     "categorie": "physique",
+     "nomJP": "プレジデントの嘲笑",
+     "nomFR": "Ricanement du Président",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Rufus.\n\nATTAQUE / EFFET\n• 8 puissantes attaques physiques Ténèbres + non-élémentaires à distance sur tous les ennemis (plus elles sont puissantes quand il y a peu d'ennemis).\n• Pendant un temps : résistance Ténèbres des ennemis −2 niveaux.\n• Rufus reçoit Hâte et le mode Burst.\n\nCOMPÉTENCES BURST (école Tireur)\n• Triple balle Mako rapide (流速三連魔晄弾) : 3 attaques physiques Ténèbres + non-élémentaires à distance sur un ennemi ; temps d'attente de Rufus −2 tours.\n• Stratégie du commandant (統率者の策略) : 2 attaques physiques Ténèbres + non-élémentaires à distance sur tous les ennemis ; faible chance de baisser la résistance Ténèbres de −1 niveau pendant un temps.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : noms des deux compétences Burst traduits à partir du japonais.",
+     "image": "images/rufus/ricanement-du-president.webp"
+    },
+    {
+     "id": "c-eclairs-enchaines-rufus-tenebres",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "連閃・ルーファウス闇",
+     "nomFR": "Éclairs enchaînés – Rufus Ténèbres",
+     "elements": [],
+     "effet": "Réservée à Rufus. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : résistance Ténèbres d'un ennemi −2 niveaux.\n• La prochaine jauge ATB de Rufus se remplit plus vite (1 fois).\n• Temps d'attente de Rufus −1 tour.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Ténèbres augmenté, débloqué au niveau d'entraînement 5.\n• Barrière 1 fois (niv. 5), débloquée au niveau d'entraînement 10.",
+     "image": "images/rufus/eclairs-enchaines-rufus-tenebres.webp"
+    },
+    {
+     "id": "c-eclairs-enchaines-rufus-tenebres-ii",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "連閃・ルーファウス闇II",
+     "nomFR": "Éclairs enchaînés – Rufus Ténèbres II",
+     "elements": [],
+     "effet": "Réservée à Rufus. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : imprégnation Ténèbres renforcée [重式].\n• Remplit 1 segment de la jauge de capacités spéciales.\n• La prochaine jauge ATB se remplit plus vite (1 fois).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Ténèbres augmenté, débloqué au niveau d'entraînement 5.\n• Barrière 1 fois (niv. 5), débloquée au niveau d'entraînement 10.",
+     "image": "images/rufus/eclairs-enchaines-rufus-tenebres-ii.webp"
+    },
+    {
+     "id": "c-regne-de-terreur",
+     "type": "閃技",
+     "categorie": "physique",
+     "nomJP": "レイン・オブ・テラー",
+     "nomFR": "Règne de terreur",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Rufus. Utilisable 3 fois.\n\nATTAQUE / EFFET\n• Sans temps d'attente : 6 attaques physiques Ténèbres + non-élémentaires à distance sur tous les ennemis.\n• Pendant un temps : magie des ennemis baissée (effet fort).\n• Dissipation (デスペル) sur les ennemis.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/rufus/regne-de-terreur.webp"
+    },
+    {
+     "id": "c-ambition-du-vice-president",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "副社長の野心",
+     "nomFR": "Ambition du vice-président",
+     "elements": [],
+     "effet": "Réservée à Rufus. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : imprégnation Ténèbres renforcée [重式] sur Rufus.\n• Le temps d'attente de Rufus est réduit de 1 tour.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/rufus/ambition-du-vice-president.webp"
+    },
+    {
+     "id": "c-talent-du-jeune-president",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "若きプレジデントの実力",
+     "nomFR": "Le vrai talent du jeune Président",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Rufus. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques physiques Ténèbres + non-élémentaires à distance sur un ennemi.\n• Imprégnation Ténèbres renforcée [重式].\n• Mode Éveil – Charisme ambitieux ; plafond de dégâts +1.\n• Effet supplémentaire selon le nombre d'alliés de la série VII en vie.\n\nMODE ÉVEIL\n• Utilisations des compétences Ténèbres illimitées.\n• Leur temps d'attente est réduit selon le niveau d'affinage.\n• À chaque compétence Ténèbres : attaque supplémentaire [Rayon critique] (クリティカル・レイ).\n\nATTAQUE SUPPLÉMENTAIRE : RAYON CRITIQUE\n• 8 attaques physiques Ténèbres + non-élémentaires à distance sur un ennemi, avec 100 % de taux de critique.\n\nSELON LES ALLIÉS DE LA SÉRIE VII EN VIE\n• 0 à 3 : défense, défense magique et esprit d'un ennemi baissent (effet très fort).\n• 4 ou plus : attaque et magie de l'équipe augmentées (effet moyen), défense et défense magique (effet faible), pendant peu de temps.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.\n\nÀ VÉRIFIER : étiquettes 対乾坤一擲 et 対フルブレイク affichées sur la capacité (non traduites). Nom exact du mode Éveil.",
+     "image": "images/rufus/talent-du-jeune-president.webp"
+    },
+    {
+     "id": "c-regne-de-terreur-ultime",
+     "type": "究極",
+     "categorie": "physique",
+     "nomJP": "究極レインオブテラー",
+     "nomFR": "Règne de terreur ultime",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Rufus. Utilisable 1 fois.\n\nATTAQUE\n• 7 puissantes attaques physiques Ténèbres + non-élémentaires à distance sur un ennemi.\n• Plafond de dégâts +1.\n\nEFFET\n• Pendant un temps : imprégnation Ténèbres renforcée [重式] (effet fort) ; plafond de dégâts +1 ; modes Ultime – Cœur, Technique et Corps (究極モード・心&技&体).\n\nMODE ULTIME – CŒUR\n• Imprégnation Ténèbres sublimée (極化, 20 %).\n• Toutes les 2 compétences Ténèbres : attaque supplémentaire [Frappe du cœur – Rufus] (2 fois max).\n• Temps d'attente des attaques physiques −10 %.\n\nMODE ULTIME – TECHNIQUE\n• Les capacités spéciales exclusives du héros sont sublimées (plus puissantes, sans consommer d'utilisation).\n• Les compétences Ténèbres sont lancées 1 fois de plus.\n\nMODE ULTIME – CORPS\n• PV max +1500.\n• À la prochaine action : barrière contre les altérations d'état (1 fois max).\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE DU CŒUR – RUFUS\n• Pendant un temps : niveau d'attaque Ténèbres de tous les alliés +1.\n\nCOMPÉTENCES SUBLIMÉES\n• Tir Mako Kai (魔晄銃改, Arts sombres) : 5 attaques Ténèbres à distance + résistance Ténèbres de l'ennemi −1. Après 3 utilisations : plus puissante et plafond +1. La compétence cible Tir Mako (魔晄銃) est sans ce bonus.\n• Tir du Président Kai (プレジデントショット改, Tireur) : 7 attaques Ténèbres à distance, avec un temps d'attente plus court que Tir du Président.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente −1 niveau.\n• Dégâts niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : « レイン » traduit par « règne » (pourrait être « pluie »). Noms des compétences sublimées traduits à partir du japonais.",
+     "image": "images/rufus/regne-de-terreur-ultime.webp"
+    },
+    {
+     "id": "c-abime-dechaine-polaire",
+     "type": "M神技",
+     "categorie": "physique",
+     "nomJP": "極星アンリーシュアビス",
+     "nomFR": "Abîme déchaîné polaire",
+     "elements": [
+      "tenebres",
+      "neutre"
+     ],
+     "effet": "Réservée à Rufus. Utilisable 1 fois.\n\n• Sans temps d'attente, pendant un temps : tous les alliés reçoivent le mode Acquisition – Rufus (習得モード・ルーファウス) : leurs dégâts Ténèbres augmentent de 5 %.\n• Rufus reçoit le mode Maître.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Barrière 万象剥離 (1 fois).\n\nMODE MAÎTRE\n• Plafond de dégâts +4.\n• Utilise une capacité spéciale sans consommer de jauge ET supprime le temps d'attente d'une capacité spéciale ou d'une Limite (1 fois max).\n• À intervalles réguliers : attaque supplémentaire [Frappe stellaire – Rufus] (5 fois max).\n• Après un certain temps : attaque supplémentaire Maître [Abîme déchaîné polaire].\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE STELLAIRE – RUFUS\n• 10 attaques physiques Ténèbres + non-élémentaires à distance sur un ennemi.\n• Le bonus de dégâts Ténèbres des alliés ayant le mode Acquisition augmente (5 niveaux : 10 / 15 / 20 / 25 / 30 %).\n\nATTAQUE SUPPLÉMENTAIRE MAÎTRE : ABÎME DÉCHAÎNÉ POLAIRE\n• Vrai plafond de dégâts +1.\n• Attaque physique Ténèbres + non-élémentaire à distance.\n• Pendant 1 tour : dégâts Ténèbres de tous les alliés +30 %.\n• Met fin au mode Maître.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Ténèbres de Rufus augmenté, débloqué au niveau d'entraînement 5.\n• Dégâts de l'attaque supplémentaire Maître niv. 1, débloqués au niveau d'entraînement 3.\n\nÀ VÉRIFIER : 万象剥離 laissé en japonais (effet inconnu).",
+     "image": "images/rufus/abime-dechaine-polaire.webp"
     }
    ]
   }
