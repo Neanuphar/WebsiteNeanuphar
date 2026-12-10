@@ -1,6 +1,6 @@
 {
- "revision": 58,
- "maj": "2026-12-10T01:13:35.000Z",
+ "revision": 59,
+ "maj": "2026-12-10T01:17:55.000Z",
  "persos": [
   {
    "id": "guerrier-de-la-lumiere",
@@ -7807,6 +7807,16 @@
    "sprite": "images/angeal/sprite.png",
    "capacites": [
     {
+     "id": "c-garde-de-la-convoitise",
+     "type": "初期",
+     "categorie": "soutien",
+     "nomJP": "色欲の守り",
+     "nomFR": "Garde de la convoitise",
+     "elements": [],
+     "effet": "Réservée à Angeal.\n\n• Pendant un temps : défense de toute l'équipe augmentée (effet faible).\n\nÀ VÉRIFIER : 色欲 traduit par « convoitise » (littéralement « désir charnel »).",
+     "image": "images/angeal/garde-de-la-convoitise.webp"
+    },
+    {
      "id": "c-eclairs-enchaines-angeal",
      "type": "閃技",
      "categorie": "soutien",
@@ -7815,6 +7825,16 @@
      "elements": [],
      "effet": "Réservée à Angeal. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : mode Materia liée II (連結マテリアモードII).\n• Remplit 1 segment de la jauge de capacités spéciales.\n• La prochaine jauge ATB se remplit plus vite (1 fois).\n\nMODE MATERIA LIÉE II\n• À la prochaine action, utiliser une compétence Vent ou Sacré donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Attaque Vent et Sacré de Angeal augmentée, débloquée au niveau d'entraînement 5.\n• Barrière de réduction de dégâts sur Angeal, 1 fois (niv. 5), débloquée au niveau d'entraînement 10.",
      "image": "images/angeal/eclairs-enchaines-angeal.webp"
+    },
+    {
+     "id": "c-priere-a-l-epee",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "剣への祈り",
+     "nomFR": "Prière à l'épée",
+     "elements": [],
+     "effet": "Réservée à Angeal. Utilisable 3 fois.\n\n• Pas de temps d'attente ; le temps d'attente de Angeal est réduit de 1 tour.\n• Pendant un temps : mode Materia liée II (連結マテリアモードII).\n\nMODE MATERIA LIÉE II\n• À la prochaine action, utiliser une compétence Vent ou Sacré donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/angeal/priere-a-l-epee.webp"
     },
     {
      "id": "c-reve-et-fierte",
