@@ -1,6 +1,6 @@
 {
- "revision": 66,
- "maj": "2026-12-10T01:44:16.000Z",
+ "revision": 67,
+ "maj": "2026-12-10T01:44:17.000Z",
  "persos": [
   {
    "id": "guerrier-de-la-lumiere",
@@ -8519,6 +8519,57 @@
      ],
      "effet": "Réservée à Zell. Utilisable 1 fois.\n\n• 3 attaques physiques Feu très puissantes, pouvant dépasser le plafond de dégâts, sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 3.\n• Consommation de jauge −1, débloquée au niveau d'entraînement 10.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
      "image": "images/zell/roi-du-combat.webp"
+    }
+   ]
+  },
+  {
+   "id": "quistis",
+   "nom": "Quistis",
+   "nomJP": "キスティス",
+   "serie": "VIII",
+   "categorie": "magique",
+   "elements": [
+    "foudre",
+    "eau",
+    "poison"
+   ],
+   "sprite": "images/quistis/sprite.png",
+   "capacites": [
+    {
+     "id": "c-decharge",
+     "type": "初期",
+     "categorie": "magique",
+     "nomJP": "電撃",
+     "nomFR": "Décharge",
+     "elements": [
+      "foudre"
+     ],
+     "effet": "Réservée à Quistis.\n\n• 1 attaque magique Foudre sur tous les ennemis.",
+     "image": "images/quistis/decharge.webp"
+    },
+    {
+     "id": "c-eclair-enchaine-quistis",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "連閃・キスティス",
+     "nomFR": "Éclair en chaîne – Quistis",
+     "elements": [],
+     "effet": "Réservée à Quistis. Utilisable 1 fois.\n\n• Sans consommer de jauge ni temps d'attente, pendant un temps : mode Tirage-échange II (スイッチドローモードII) sur Quistis.\n• La prochaine jauge ATB se remplit instantanément (1 fois).\n• Le temps d'attente de Quistis est réduit de 2 tours.\n\nMODE TIRAGE-ÉCHANGE II\n• À la prochaine action, utiliser une compétence Eau ou Poison donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Niveau d'attaque Eau et Poison de Quistis augmenté, débloqué au niveau d'entraînement 5.\n• Barrière de réduction des dégâts (1 fois) niv. 5, débloquée au niveau d'entraînement 10.\n\nÀ VÉRIFIER : « 連閃 » traduit « Éclair en chaîne ».",
+     "image": "images/quistis/eclair-enchaine-quistis.webp"
+    },
+    {
+     "id": "c-eveil-souffle-mixte",
+     "type": "D覚醒",
+     "categorie": "magique",
+     "nomJP": "覚醒ミックスブレス",
+     "nomFR": "Éveil Souffle mixte",
+     "elements": [
+      "eau",
+      "poison",
+      "neutre"
+     ],
+     "effet": "Réservée à Quistis. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques magiques puissantes Eau + Poison + non-élémentaires sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : magie et esprit (effet moyen) et défense magique (effet faible) de toute l'équipe augmentés.\n• Pendant un temps : plafond de dégâts de Quistis +1 niveau ; mode Tirage-échange II (スイッチドローモードII).\n• Active le mode D-Éveil Instructrice I [Quistis] et la Résonance des souvenirs.\n\nMODE D-ÉVEIL INSTRUCTRICE I [QUISTIS] (avant la Dual Shift) (教官D覚醒モード・壱)\n• Boost des compétences Eau ou Poison, effet max : moyen.\n• Les compétences Eau ou Poison se lancent 2 fois de plus.\n• Toutes les 2 compétences Eau ou Poison utilisées : attaque supplémentaire [D Bio Breath] (2 fois max).\n\nDUAL SHIFT\n• Fait passer Quistis en mode D-Éveil Instructrice II [Quistis]. Ce mode dure 1 tour, quel que soit le moment où la Dual Shift se déclenche, et quel que soit le nombre d'actions effectuées depuis le mode I.\n\nMODE D-ÉVEIL INSTRUCTRICE II [QUISTIS] (après la Dual Shift) (教官D覚醒モード・弐)\n• Boost des compétences Eau ou Poison, effet max : moyen.\n• Les compétences Eau ou Poison n'ont plus de temps d'attente.\n• Chaque compétence Eau ou Poison utilisée déclenche l'attaque supplémentaire [D Mix Toxin].\n\nMODE TIRAGE-ÉCHANGE II\n• À la prochaine action, utiliser une compétence Eau ou Poison donne, pendant un temps, l'imprégnation renforcée [重式] de l'élément correspondant.\n\nATTAQUE SUPPLÉMENTAIRE : D BIO BREATH (Dバイオブレス)\n• 6 attaques magiques Eau + Poison + non-élémentaires sur un ennemi.\n• Pendant un temps : défense magique de l'ennemi fortement réduite (effet fort).\n\nATTAQUE SUPPLÉMENTAIRE : D MIX TOXIN (Dミックストキシン)\n• Pendant 3 tours : dégâts des compétences Eau ou Poison de toute l'équipe augmentés (effet moyen).\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Eau ou Poison de Quistis +5 %.\n\nNE SE CUMULE PAS AVEC\nLes modes D-Éveil Instructrice I et II [Quistis] et le mode Éveil Instructrice.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : « 教官 » traduit « Instructrice » ; la défense magique réduite par D Bio Breath est celle de l'ennemi.",
+     "image": "images/quistis/eveil-souffle-mixte.webp"
     }
    ]
   }
