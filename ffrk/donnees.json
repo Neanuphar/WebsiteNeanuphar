@@ -1,5 +1,5 @@
 {
- "revision": 64,
+ "revision": 65,
  "maj": "2026-12-10T01:38:28.000Z",
  "persos": [
   {
@@ -8308,6 +8308,157 @@
      ],
      "effet": "Réservée à Squall. Utilisable 2 fois.\n\n1RE UTILISATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Sans consommer de jauge ni temps d'attente : Squall reçoit l'état [Vrai arcane renforcé – Squall Feu].\n• Pendant un temps : imprégnation Feu renforcée [重式] ; plafond de dégâts +1.\n\n2E UTILISATION : D&JUNCTION SUPRÊME\n• 20 attaques physiques Feu + non-élémentaires sur un ennemi.\n• Attaque physique Feu + non-élémentaire pouvant dépasser le plafond de dégâts.\n• Retire l'état [Vrai arcane renforcé – Squall Feu].\n\nÉTAT : VRAI ARCANE RENFORCÉ – SQUALL FEU\n• Selon les dégâts infligés pendant l'état, la puissance et le plafond de dégâts de [D&Junction suprême] augmentent (2 niveaux max).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Statistiques de Squall niv. 1 après la 1re utilisation.\n• Temps d'attente de la 2e utilisation niv. 1.\n• Consommation de jauge de la 2e utilisation −1, débloquée au niveau d'entraînement 10.",
      "image": "images/squall/dj-supreme.webp"
+    }
+   ]
+  },
+  {
+   "id": "rinoa",
+   "nom": "Rinoa",
+   "nomJP": "リノア",
+   "serie": "VIII",
+   "categorie": "magique",
+   "elements": [
+    "glace",
+    "terre"
+   ],
+   "sprite": "images/rinoa/sprite.png",
+   "capacites": [
+    {
+     "id": "c-valy-funerailles-glace",
+     "type": "Burst",
+     "categorie": "magique",
+     "nomJP": "ヴァリー・氷葬",
+     "nomFR": "Valy – Funérailles de glace",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa.\n\nATTAQUE / EFFET\n• 8 puissantes attaques magiques Glace + non-élémentaires sur tous les ennemis.\n• Pendant un temps : imprégnation Glace, Hâte et mode Burst.\n\nCOMPÉTENCES BURST\n• Vraie magie – Monde gelé (真の魔法・凍界, Magie noire) : 4 attaques magiques Glace + non-élémentaires sur un ennemi, d'autant plus puissantes que la magie de Rinoa est élevée.\n• Vraie magie – Destruction magique (真の魔法・魔壊, Sorcière) : pendant un temps, magie d'un ennemi baissée (effet fort) et magie de Rinoa augmentée (effet moyen).\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.\n\nÀ VÉRIFIER : noms des compétences Burst traduits à partir du japonais.",
+     "image": "images/rinoa/valy-funerailles-glace.webp"
+    },
+    {
+     "id": "c-valy-destruction-glaciale",
+     "type": "超絶",
+     "categorie": "magique",
+     "nomJP": "ヴァリー・氷壊",
+     "nomFR": "Valy – Destruction glaciale",
+     "elements": [
+      "glace"
+     ],
+     "effet": "Réservée à Rinoa.\n\nATTAQUE / EFFET\n• 10 puissantes attaques magiques Glace sur un ennemi.\n• Pendant un temps : imprégnation Glace ; dégâts des compétences Magie noire de Rinoa augmentés (effet moyen).\n• Rinoa passe en mode Brave et son niveau Brave passe à 2.\n\nCOMPÉTENCE BRAVE (école Magie noire) : VRAIE MAGIE – EFFONDREMENT DE GLACE (真の魔法・崩氷)\n• Niv. 0 : attaque magique Glace sur un ennemi.\n• Niv. 1 à 3 : même attaque, pouvant dépasser le plafond de dégâts.\n• Le niveau Brave augmente à chaque compétence Magie noire utilisée.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.",
+     "image": "images/rinoa/valy-destruction-glaciale.webp"
+    },
+    {
+     "id": "c-valy-armure-magique",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "ヴァリー・魔装",
+     "nomFR": "Valy – Armure magique",
+     "elements": [],
+     "effet": "Réservée à Rinoa. Utilisable 3 fois.\n\n• Sans temps d'attente, pendant un temps : le temps d'attente des compétences Magie noire de Rinoa est réduit.\n• Boost des compétences Magie noire (effet moyen max).\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.\n\nÀ VÉRIFIER : 魔装 traduit « armure magique ».",
+     "image": "images/rinoa/valy-armure-magique.webp"
+    },
+    {
+     "id": "c-valy-poussiere-de-glace",
+     "type": "閃技",
+     "categorie": "magique",
+     "nomJP": "ヴァリー・細氷",
+     "nomFR": "Valy – Poussière de diamant",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• 6 attaques magiques Glace + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Glace renforcée [重式].\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.\n\nÀ VÉRIFIER : 細氷 traduit « poussière de diamant ».",
+     "image": "images/rinoa/valy-poussiere-de-glace.webp"
+    },
+    {
+     "id": "c-pouvoir-sublime-sorciere",
+     "type": "閃技",
+     "categorie": "soutien",
+     "nomJP": "昇華されし魔女の力",
+     "nomFR": "Pouvoir sublimé de la sorcière",
+     "elements": [],
+     "effet": "Réservée à Rinoa. Utilisable 1 fois.\n\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Pendant un temps : plafond de dégâts de Rinoa +1.\n• Pendant un temps : quand ses attaques touchent une faiblesse ou une légère faiblesse, les dégâts augmentent pendant 2 tours (effet moyen).\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.",
+     "image": "images/rinoa/pouvoir-sublime-sorciere.webp"
+    },
+    {
+     "id": "c-tir-du-cherubin",
+     "type": "覚醒",
+     "categorie": "magique",
+     "nomJP": "ケルヴィムショット",
+     "nomFR": "Tir du Chérubin",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques magiques Glace + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Glace ; mode Éveil de glace ; plafond de dégâts +1.\n• Toutes les 3 compétences Glace : attaque supplémentaire [Apocalypse glacial] (フリーズアポカリプス).\n\nMODE ÉVEIL DE GLACE\n• Utilisations des compétences Glace illimitées.\n• Boost des compétences Glace (effet moyen max).\n• Les compétences Glace sont lancées 1 fois de plus.\n\nATTAQUE SUPPLÉMENTAIRE : APOCALYPSE GLACIAL\n• Attaque magique Glace + non-élémentaire pouvant dépasser le plafond de dégâts sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 3.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.",
+     "image": "images/rinoa/tir-du-cherubin.webp"
+    },
+    {
+     "id": "c-berceau-stellaire",
+     "type": "覚醒",
+     "categorie": "magique",
+     "nomJP": "スタークレイドル",
+     "nomFR": "Berceau stellaire",
+     "elements": [
+      "terre",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques magiques Terre + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Terre ; mode Éveil de Terre éclair ; plafond de dégâts +1 ; Furie de compétences (アビリティバーサク).\n• Mode Création stellaire (創星モード) : à la 5e compétence Terre, attaque supplémentaire [Grand Apocalypse] et fin du mode.\n\nMODE ÉVEIL DE TERRE ÉCLAIR (瞬地覚醒モード)\n• Utilisations des compétences Terre illimitées.\n• Boost des compétences Terre (effet moyen max).\n• Temps d'attente des compétences Terre supprimé.\n\nMODE CRÉATION STELLAIRE\n• Niveau d'attaque Terre de Rinoa +5.\n• À la 5e compétence Terre : attaque supplémentaire [Grand Apocalypse] et fin du mode.\n\nATTAQUE SUPPLÉMENTAIRE : GRAND APOCALYPSE\n• 2 attaques magiques Terre + non-élémentaires pouvant dépasser le plafond de dégâts sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 6.\n• Utilisations +1, débloqué au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Magie +10.\n\nÀ VÉRIFIER : アビリティバーサク = « Furie de compétences » (à confirmer).",
+     "image": "images/rinoa/berceau-stellaire.webp"
+    },
+    {
+     "id": "c-apocalypse-r",
+     "type": "S奥義",
+     "categorie": "magique",
+     "nomJP": "アポカリプス・R",
+     "nomFR": "Apocalypse R",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 15 attaques magiques Glace + non-élémentaires sur un ennemi.\n• Pendant un temps : imprégnation Glace renforcée [重式] (effet fort) ; mode Synchro ; plafond de dégâts +1.\n• Les 3 prochaines jauges ATB de Rinoa se remplissent instantanément ; temps d'attente réduit de 1 tour.\n\nCOMPÉTENCES SYNCHRO (école Magie noire, condition : compétence Glace)\n• Vraie magie – Grâce glacée (真の魔法・氷雅) : 6 attaques magiques Glace + non-élémentaires sur un ennemi, plus puissantes si l'ennemi a une faiblesse ou une légère faiblesse.\n• Vraie magie – Éclat de glace (真の魔法・氷裂) : attaque magique Glace + non-élémentaire pouvant dépasser le plafond de dégâts ; temps d'attente de Rinoa −1 tour.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1.\n• Temps d'attente niv. 1.\n\nÀ VÉRIFIER : noms des compétences Synchro traduits à partir du japonais.",
+     "image": "images/rinoa/apocalypse-r.webp"
+    },
+    {
+     "id": "c-valy-supreme",
+     "type": "真奥義",
+     "categorie": "magique",
+     "nomJP": "ヴァリー・極",
+     "nomFR": "Valy suprême",
+     "elements": [
+      "glace",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 2 fois.\n\n1RE UTILISATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Sans consommer de jauge ni temps d'attente : Rinoa reçoit l'état [Vrai arcane renforcé – Rinoa].\n• Pendant un temps : imprégnation Glace renforcée [重式] ; plafond de dégâts +1.\n\n2E UTILISATION : VALY SUPRÊME\n• 20 attaques magiques Glace + non-élémentaires sur un ennemi.\n• Attaque magique Glace + non-élémentaire pouvant dépasser le plafond de dégâts.\n• Retire l'état [Vrai arcane renforcé – Rinoa].\n\nÉTAT : VRAI ARCANE RENFORCÉ – RINOA\n• Selon les dégâts infligés pendant l'état, la puissance et le plafond de dégâts de [Valy suprême] augmentent (2 niveaux max).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Statistiques de Rinoa niv. 1 après la 1re utilisation.\n• Temps d'attente de la 2e utilisation niv. 1.\n• Consommation de jauge de la 2e utilisation −1, débloquée au niveau d'entraînement 10.",
+     "image": "images/rinoa/valy-supreme.webp"
+    },
+    {
+     "id": "c-eveil-sorciere-ultime",
+     "type": "究極",
+     "categorie": "magique",
+     "nomJP": "究極魔女の覚醒",
+     "nomFR": "Éveil de la sorcière ultime",
+     "elements": [
+      "glace",
+      "terre",
+      "neutre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 1 fois.\n\nATTAQUE / EFFET\n• 7 puissantes attaques magiques Glace + Terre + non-élémentaires sur un ennemi ; plafond de dégâts +1.\n• Pendant un temps : imprégnation Glace ou Terre renforcée [重式] (effet moyen) selon l'élément de la capacité spéciale utilisée.\n• Pendant un temps : plafond de dégâts +2 ; modes Ultime – Cœur, Technique et Corps (究極モード・心&技&体).\n\nMODE ULTIME – CŒUR\n• Imprégnation Glace ou Terre sublimée (極化, 20 %).\n• À chaque compétence Glace ou Terre : attaque supplémentaire [Frappe du cœur – Rinoa] (1 fois max).\n• Temps d'attente des attaques magiques −10 %.\n\nMODE ULTIME – TECHNIQUE\n• Les capacités spéciales exclusives du héros sont sublimées (plus puissantes, sans consommer d'utilisation).\n• Les compétences Glace ou Terre sont lancées 1 fois de plus.\n\nMODE ULTIME – CORPS\n• PV max +1500.\n• À la prochaine action : barrière contre les altérations d'état (1 fois max).\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE DU CŒUR – RINOA\n• Remplit 1 segment de la jauge de capacités spéciales de Rinoa.\n\nCOMPÉTENCE SUBLIMÉE\n• Valy Kai (ヴァリー改, Sorcière) : 6 attaques magiques Glace + Terre sur un ennemi, avec un long temps d'attente. Après 3 utilisations : plus puissante et plafond de dégâts +1. La compétence cible Valy est sans ce bonus.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente niv. 1.\n• Dégâts niv. 1, débloqués au niveau d'entraînement 3.",
+     "image": "images/rinoa/eveil-sorciere-ultime.webp"
+    },
+    {
+     "id": "c-pouvoir-divin-rinoa",
+     "type": "O神技",
+     "categorie": "magique",
+     "nomJP": "神威・リノア",
+     "nomFR": "Pouvoir divin – Rinoa",
+     "elements": [
+      "glace",
+      "terre"
+     ],
+     "effet": "Réservée à Rinoa. Utilisable 2 fois.\n\nATTAQUE\n• 7 attaques magiques Glace ou Terre sur un ennemi, dont l'effet dépend de l'imprégnation de Rinoa et de conditions.\n• + 3 attaques magiques Glace ou Terre pouvant dépasser le plafond de dégâts et ignorant la défense magique.\n\nSI RINOA A L'IMPRÉGNATION GLACE\n• Compétences Glace équipées dans l'équipe : 2 ou moins → plafond de dégâts +1.\n• 3 à 4 → plafond +2 et puissance accrue.\n• 5 ou plus → plafond +4 et puissance accrue.\n• 5 ou plus ET au moins 2 alliés avec l'imprégnation Glace → plafond +5 et puissance accrue.\n\nSI RINOA A L'IMPRÉGNATION TERRE\n• Mêmes paliers avec les compétences Terre équipées et les alliés imprégnés Terre.\n\n• Avec une autre imprégnation ou aucune : c'est l'effet de l'imprégnation Glace qui s'applique.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts niv. 1, débloqués au niveau d'entraînement 2.\n• Temps d'attente niv. 1, débloqué au niveau d'entraînement 2.\n\nÀ VÉRIFIER : « 神威 » traduit « Pouvoir divin » (même choix que pour Reno).",
+     "image": "images/rinoa/pouvoir-divin-rinoa.webp"
     }
    ]
   }
