@@ -142,6 +142,7 @@
       color: var(--texte);
       cursor: pointer;
     }
+    .choix[hidden] { display: none; }
     .choix button + button { border-left: 1px solid var(--bord); }
     .choix button:hover { background: var(--fond); }
     .choix button[aria-pressed="true"] { background: var(--accent); color: var(--carte); font-weight: 600; }
@@ -307,6 +308,7 @@
       {
         titre: "Crêpes à la vanille, 4 œufs",
         categorie: "Crêpes au blé",
+        double: false,
         resume: "La base : pâte fine et souple, sans alcool, vanille plutôt que sucre.",
         portions: "[15] à [20] crêpes",
         temps: "~20 min + 30 min de repos",
@@ -337,14 +339,14 @@
           "Lait entier : plus moelleux et plus goûteux. Le demi-écrémé donne des crêpes un peu plus sèches et fragiles.",
           "Crêpes cassantes : en général feu trop fort ou cuisson trop longue. Les empiler sous une assiette et ne pas sauter le repos.",
           "Pour des crêpes salées : retirer le sucre et la vanille.",
-          "Doublée : environ 30 à 40 crêpes. Au blender, la pâte dépasse la capacité de la plupart des machines : faire deux fournées et les mélanger dans un grand saladier, ou fouetter à la main.",
-          "Plus d'œufs : voir les versions 5 œufs et 6 œufs.",
+          "Pour plus de crêpes : voir les versions 5, 6 et 8 œufs.",
         ],
         source: "",
       },
       {
         titre: "Crêpes à la vanille, 5 œufs",
         categorie: "Crêpes au blé",
+        double: false,
         resume: "Pâte fine et souple, vanille plutôt que sucre.",
         portions: "[19] à [25] crêpes",
         temps: "~20 min + 30 min de repos",
@@ -377,6 +379,7 @@
       {
         titre: "Crêpes à la vanille, 6 œufs",
         categorie: "Crêpes au blé",
+        double: false,
         resume: "La recette de base ×1,5, pour environ 25 crêpes.",
         portions: "[22] à [30] crêpes",
         temps: "~25 min + 30 min de repos",
@@ -406,8 +409,40 @@
         source: "",
       },
       {
+        titre: "Crêpes à la vanille, 8 œufs",
+        categorie: "Crêpes au blé",
+        double: false,
+        resume: "La recette de base ×2, pour environ 35 crêpes.",
+        portions: "30 à 40 crêpes",
+        temps: "~30 min + 30 min de repos",
+        ingredients: [
+          "400 g de farine T45 ou T55",
+          "100 g de Maïzena",
+          "8 œufs",
+          "1 L de lait entier",
+          "200 ml d'eau plate",
+          "100 g de beurre fondu (tiède)",
+          "2 c. à soupe de sucre",
+          "4 c. à café d'extrait de vanille",
+          "2 pincées de sel",
+        ],
+        etapes: [
+          "Au fouet, dans un très grand saladier : mélanger la farine, la Maïzena, le sucre et le sel, creuser un puits et y casser les œufs. Fouetter en ramenant la farine petit à petit, puis verser le lait en filet sans cesser de fouetter. Ajouter l'eau, le beurre tiède et la vanille.",
+          "Laisser reposer au moins 30 min (idéalement 1 h), couvert, à température ambiante.",
+          "Chauffer une poêle de 24 à 26 cm à feu moyen-vif, la graisser légèrement avec un essuie-tout beurré.",
+          "Remuer la pâte avant chaque louche (la Maïzena se dépose au fond). Verser une petite louche, juste de quoi couvrir le fond, et étaler tout de suite en tournant la poêle.",
+          "Retourner quand les bords se décollent et dorent. Empiler les crêpes sous une assiette pour qu'elles restent souples.",
+        ],
+        notes: [
+          "C'est la recette à 4 œufs multipliée par 2.",
+          "La pâte fait plus de 2 L, ce qui dépasse la capacité de la plupart des blenders : la faire au fouet, ou en deux fournées au blender mélangées dans un grand saladier.",
+        ],
+        source: "",
+      },
+      {
         titre: "Crêpes sans gluten, 4 œufs",
         categorie: "Crêpes sans gluten",
+        double: false,
         resume: "Farine de riz et Maïzena à la place du blé, vanille, sucre facultatif.",
         portions: "[15] à [20] crêpes",
         temps: "~25 min + 30 min de repos",
@@ -445,6 +480,7 @@
       {
         titre: "Crêpes sans gluten, 4 œufs, à l'eau gazeuse",
         categorie: "Crêpes sans gluten",
+        double: false,
         resume: "Même pâte sans gluten, avec de l'eau gazeuse ajoutée juste avant la cuisson.",
         portions: "[15] à [20] crêpes",
         temps: "~25 min + 30 min de repos",
@@ -481,6 +517,7 @@
       {
         titre: "Crêpes sans gluten, 6 œufs",
         categorie: "Crêpes sans gluten",
+        double: false,
         resume: "La version sans gluten ×1,5, pour environ 25 crêpes.",
         portions: "[22] à [30] crêpes",
         temps: "~30 min + 30 min de repos",
@@ -516,6 +553,7 @@
       {
         titre: "Crêpes sans gluten, 1 œuf",
         categorie: "Crêpes sans gluten",
+        double: false,
         resume: "Petite fournée pour essayer, avec un seul œuf.",
         portions: "[4] à [5] crêpes",
         temps: "~15 min + 30 min de repos",
@@ -635,6 +673,7 @@
         choix.append(b);
         return [f, b];
       });
+      choix.hidden = r.double === false;
       c.append(choix);
 
       const infos = el("div", "infos");
