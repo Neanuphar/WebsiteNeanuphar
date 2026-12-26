@@ -1,6 +1,6 @@
 {
- "revision": 68,
- "maj": "2026-12-10T01:44:17.000Z",
+ "revision": 69,
+ "maj": "2026-12-26T20:21:41.000Z",
  "persos": [
   {
    "id": "guerrier-de-la-lumiere",
@@ -4613,6 +4613,32 @@
      "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques Feu + Eau + Vent + Terre + non-élémentaire sur un ennemi.\n• Pendant un temps : dégâts critiques de Bartz augmentés.\n• Pendant un temps : mode Éveil Apprentissage, et plafond de dégâts +1 niveau.\n• Active le mode Quadruple élément II.\n• Chaque compétence Feu, Eau, Vent ou Terre utilisée : attaque supplémentaire, qui alterne dans l'ordre entre [Garde baissée (V)], [Vent blanc (V)] et [Garde puissante (V)].\n\nMODE ÉVEIL APPRENTISSAGE (ラーニング覚醒モード)\n• Compétences Feu, Eau, Vent et Terre utilisables à l'infini.\n• Temps d'attente de ces compétences réduit selon leur niveau d'affinage (精錬度).\n• Ces compétences se lancent 1 fois de plus.\n\nMODE QUADRUPLE ÉLÉMENT II (クアッドエレメントモードII)\n• Si Bartz utilise une compétence Vent, Eau, Feu ou Terre à sa prochaine action : pendant un temps, imprégnation renforcée [重式] de cet élément.\n\nATTAQUES SUPPLÉMENTAIRES\n• Garde baissée (V) (ガードオファ【V】) : pendant un temps, défense et défense magique de tous les ennemis réduites (effet fort).\n• Vent blanc (V) (ホワイトウインド【V】) : toute l'équipe récupère 2000 PV.\n• Garde puissante (V) (マイティガード【V】) : barrière de réduction de dégâts pour toute l'équipe, 1 fois (effet moyen).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10."
     },
     {
+     "id": "c-eveil-du-feu",
+     "type": "覚醒",
+     "categorie": "physique",
+     "nomJP": "炎のめざめ",
+     "nomFR": "Éveil du feu",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques puissantes Feu + non-élémentaire sur un ennemi.\n• Barrière de réduction des dégâts sur Bartz, 1 fois (effet fort).\n• Pendant un temps : imprégnation Feu renforcée [重式].\n• Pendant un temps : mode Éveil Magilame, plafond de dégâts +1 niveau, et mode [Guide du feu].\n\nMODE ÉVEIL MAGILAME (魔法剣覚醒モード)\n• Compétences Magilame utilisables à l'infini.\n• Boost des compétences Magilame, effet max : moyen.\n• Les compétences Magilame se lancent 1 fois de plus.\n\nMODE GUIDE DU FEU (炎の導きモード)\n• Quand la barrière de réduction des dégâts est consommée : attaque supplémentaire [Lame de feu du maître].\n• Le mode prend fin après 2 déclenchements de [Lame de feu du maître].\n\nATTAQUE SUPPLÉMENTAIRE : LAME DE FEU DU MAÎTRE (マスター炎剣)\n• 3 attaques physiques Feu + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Feu.\n• Barrière de réduction des dégâts sur Bartz, 1 fois (effet fort).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1), débloqué au niveau d'entraînement 6.\n• 1 utilisation de plus, débloquée au niveau d'entraînement 15.\n\nBONUS D'APPRENTISSAGE (修得時)\n• Attaque +10.",
+     "image": "images/bartz/eveil-du-feu.webp"
+    },
+    {
+     "id": "c-eveil-de-l-eau",
+     "type": "D覚醒",
+     "categorie": "physique",
+     "nomJP": "覚醒水のめざめ",
+     "nomFR": "Éveil – Éveil de l'eau",
+     "elements": [
+      "eau",
+      "neutre"
+     ],
+     "image": "images/bartz/eveil-de-l-eau.webp",
+     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques physiques puissantes Eau + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Eau renforcée [重式], et plafond de dégâts +1 niveau.\n• Active le mode D-Éveil Magilame I [Bartz Eau] et la Résonance des souvenirs.\n• Bartz n'a aucun temps d'attente pendant 2 tours.\n\nMODE D-ÉVEIL MAGILAME I (avant la Dual Shift)\n• Boost des compétences Magilame, effet max : moyen.\n• Les compétences Magilame se lancent 2 fois de plus.\n• Chaque compétence Magilame équipée utilisée : attaque supplémentaire [D Danse magilame – Eau] (2 fois max).\n\nDUAL SHIFT\n• Fait passer Bartz en mode D-Éveil Magilame II (retire le mode I).\n• Durée du mode II selon le nombre d'actions faites depuis le mode I : 1 action → 3 tours, 2 → 3 tours, 3 → 2 tours, 4 → 1 tour, 5 et plus → icône barrée.\n\nMODE D-ÉVEIL MAGILAME II (après la Dual Shift)\n• Plafond de dégâts +1 niveau.\n• Boost des compétences Magilame, effet max : moyen.\n• Les compétences Magilame n'ont plus de temps d'attente.\n• Taux de critique à 100 %.\n• Chaque compétence Magilame utilisée : attaque supplémentaire [D Épée d'eau vive], selon le nombre d'alliés en Résonance du destin (天命の共鳴) encore en vie (2 fois max).\n\nATTAQUE SUPPLÉMENTAIRE : D DANSE MAGILAME – EAU (D魔法剣乱舞・水)\n• Attaque physique Eau + non-élémentaire sur un ennemi, qui peut dépasser le plafond de dégâts.\n\nATTAQUE SUPPLÉMENTAIRE : D ÉPÉE D'EAU VIVE (D流水の剣)\n• 0 à 2 alliés en Résonance du destin : attaque physique Eau + non-élémentaire sur un ennemi, qui peut dépasser le plafond de dégâts ; pendant 1 tour, les compétences Magilame de Bartz se lancent 1 fois de plus.\n• 3 ou plus : pendant 1 tour, les compétences Magilame de toute l'équipe se lancent 1 fois de plus.\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Magilame de Bartz +5 %.\n\nNE SE CUMULE PAS AVEC\nLes modes D-Éveil Magilame I et II [Bartz Eau] et le mode Éveil Magilame.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : 天命の共鳴 traduit « Résonance du destin » (ce qui l'active n'est pas dit) ; à partir de 5 actions, l'icône est barrée."
+    },
+    {
      "id": "c-lien-de-la-terre",
      "type": "S奥義",
      "categorie": "physique",
@@ -4624,6 +4650,32 @@
      ],
      "image": "images/bartz/lien-de-la-terre.webp",
      "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques puissantes Terre + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Terre renforcée [重式] (effet fort).\n• Pendant un temps : mode Synchro, et plafond de dégâts +1 niveau.\n• Toutes les 3 compétences Synchro utilisées : pendant un temps, imprégnation Terre.\n\nCOMPÉTENCES SYNCHRO\n• Coup de poing gobelin de la terre (大地のゴブリンパンチ, école Magilame, déclenchée par une compétence Terre) : 6 attaques physiques Terre + non-élémentaire sur un ennemi ; plus puissante à chaque utilisation (2 paliers max).\n• Lame de sable (砂塵の刃, école Magilame, déclenchée par une compétence Terre) : 3 attaques physiques Terre + non-élémentaire sur un ennemi, et effet en plus selon les alliés de FF V en vie :\n  – 1 : taux de critique de Bartz à 100 % pendant 1 tour, et son temps d'attente réduit de 2 tours ;\n  – 2 ou plus : pareil, et dégâts critiques augmentés pendant 1 tour.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1)."
+    },
+    {
+     "id": "c-lien-de-l-eau",
+     "type": "S奥義",
+     "categorie": "physique",
+     "nomJP": "水のきずな",
+     "nomFR": "Lien de l'eau",
+     "elements": [
+      "eau",
+      "neutre"
+     ],
+     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques Eau + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Eau renforcée [重式] (effet fort).\n• Pendant un temps : mode Synchro, plafond de dégâts +1 niveau, et résistance au Feu de Bartz +1 niveau.\n• Toutes les 3 compétences Synchro utilisées : pendant un temps, résistance au Feu +1 niveau, et mode [Prévenance].\n\nCOMPÉTENCES SYNCHRO\n• Frappes en désordre Aquara (ウォタガ剣みだれうち, école Magilame, déclenchée par une compétence Eau) : 6 attaques physiques Eau + non-élémentaire sur un ennemi.\n• Danse de l'eau courante (流水の舞い, école Attaque physique, déclenchée par une compétence Eau) : sans temps d'attente, la prochaine fois que Bartz utilise une compétence Magilame au tour suivant, elle se lance 1 fois de plus ; pendant un temps, niveau d'attaque Eau +1.\n\nMODE PRÉVENANCE (いたわりモード)\n• Tant que le mode dure, selon le niveau de résistance au Feu de Bartz : dégâts de ses compétences Eau augmentés (effet max : moyen, 3 paliers) et temps d'attente réduit (3 paliers max).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1).\n\nÀ VÉRIFIER : ウォタガ traduit par « Aquara » (Waterga).",
+     "image": "images/bartz/lien-de-l-eau.webp"
+    },
+    {
+     "id": "c-lien-du-feu",
+     "type": "S奥義",
+     "categorie": "physique",
+     "nomJP": "炎のきずな",
+     "nomFR": "Lien du feu",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 15 attaques physiques Feu + non-élémentaire sur un ennemi.\n• Pendant un temps : imprégnation Feu renforcée [重式] (effet fort).\n• Pendant un temps : mode Synchro, plafond de dégâts +1 niveau, et mode [Résolution du feu].\n\nCOMPÉTENCES SYNCHRO\n• Frappes en désordre Firaga (ファイガ剣みだれうち, école Magilame, déclenchée par une compétence Feu) : 6 attaques physiques Feu + non-élémentaire sur un ennemi, plus puissantes à chaque activation (4 paliers max) ; le temps d'attente de Bartz est réduit de 1 tour.\n• Frappe de l'épée de feu (炎剣の一撃, école Magilame, déclenchée par une compétence Feu) : une attaque physique Feu + non-élémentaire qui peut dépasser le plafond de dégâts ; le temps d'attente de Bartz est supprimé pour 1 tour.\n\nMODE RÉSOLUTION DU FEU (炎の決意モード)\n• Chaque fois qu'un allié autre que Bartz utilise une compétence Feu : attaque supplémentaire [Lame de poussière ardente].\n• Après 4 déclenchements de [Lame de poussière ardente], le mode prend fin.\n• À la fin du mode : attaque supplémentaire [Danse du cœur ardent].\n\nATTAQUE SUPPLÉMENTAIRE : LAME DE POUSSIÈRE ARDENTE (炎塵の刃)\n• 3 attaques physiques Feu + non-élémentaire sur un ennemi.\n• Pendant un temps : niveau d'attaque Feu +1.\n\nATTAQUE SUPPLÉMENTAIRE : DANSE DU CŒUR ARDENT (炎心の舞い)\n• Au tour suivant, quand Bartz utilise une compétence Magilame, elle se lance encore 3 fois.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Temps d'attente de la capacité réduit (niv. 1).\n\nÀ VÉRIFIER : ファイガ traduit par « Firaga ».",
+     "image": "images/bartz/lien-du-feu.webp"
     },
     {
      "id": "c-coeur-des-cristaux-reunis",
@@ -4639,21 +4691,6 @@
      ],
      "image": "images/bartz/coeur-des-cristaux-reunis.webp",
      "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 3 attaques physiques ultra-puissantes Vent + Eau + Feu + Terre sur un ennemi, qui peuvent dépasser le plafond de dégâts.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Dégâts de la capacité augmentés (niv. 1).\n• Consomme 1 segment de jauge en moins, débloqué au niveau d'entraînement 10.\n\nBONUS D'APPRENTISSAGE\n• Attaque +10."
-    },
-    {
-     "id": "c-porteur-des-elements",
-     "type": "LBOF",
-     "categorie": "physique",
-     "nomJP": "エレメントブリンガー",
-     "nomFR": "Porteur des éléments",
-     "elements": [
-      "vent",
-      "eau",
-      "feu",
-      "terre"
-     ],
-     "image": "images/bartz/porteur-des-elements.webp",
-     "effet": "Réservée à Bartz. Limit Break, utilisable 1 fois.\n\nATTAQUE\n• 4 attaques physiques ultra-puissantes Feu + Eau + Vent + Terre sur un ennemi : elles ignorent la défense, ont un taux de critique de 100 % et peuvent dépasser le plafond de dégâts.\n• Consomme de la jauge de Limite : la puissance dépend de la quantité de jauge consommée.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Effet de la jauge de Limite augmenté (niv. 1).\n• Temps d'attente de la Limit Break réduit (niv. 1)."
     },
     {
      "id": "c-maitre-des-metiers-terre",
@@ -4682,6 +4719,32 @@
      "effet": "Réservée à Bartz. Se lance en 2 fois.\n\n1RE ACTIVATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Active l'état [Vrai arcane renforcé – Bartz Vent].\n• Pendant un temps : imprégnation Vent renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau.\n\n2E ACTIVATION : MAÎTRE DES MÉTIERS – VENT\n• 20 attaques physiques à distance Vent + non-élémentaire sur un ennemi.\n• Puis une attaque physique à distance Vent + non-élémentaire qui peut dépasser le plafond de dégâts.\n• Met fin à l'état [Vrai arcane renforcé].\n\nÉTAT [VRAI ARCANE RENFORCÉ – BARTZ VENT]\n• Plus Bartz inflige de dégâts pendant cet état, plus la 2e activation devient puissante et plus son plafond de dégâts monte (jusqu'à 2 paliers).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Après la 1re activation : statistiques de Bartz augmentées (niv. 1).\n• Temps d'attente de la 2e activation réduit (niv. 1).\n• La 2e activation consomme 1 segment de jauge en moins, débloqué au niveau d'entraînement 10."
     },
     {
+     "id": "c-maitre-des-metiers-feu",
+     "type": "真奥義",
+     "categorie": "physique",
+     "nomJP": "ジョブマスター・炎",
+     "nomFR": "Maître des métiers – Feu",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Bartz. Se lance en 2 fois.\n\n1RE ACTIVATION : LIBÉRATION DU VRAI ARCANE (真奥義解放)\n• Ne consomme pas de jauge et n'a pas de temps d'attente.\n• Active l'état [Vrai arcane renforcé – Bartz Feu].\n• Pendant un temps : imprégnation Feu renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau.\n\n2E ACTIVATION : MAÎTRE DES MÉTIERS – FEU\n• 20 attaques physiques Feu + non-élémentaire sur un ennemi.\n• Puis une attaque physique Feu + non-élémentaire qui peut dépasser le plafond de dégâts.\n• Met fin à l'état [Vrai arcane renforcé].\n\nÉTAT [VRAI ARCANE RENFORCÉ – BARTZ FEU]\n• Plus Bartz inflige de dégâts pendant cet état, plus la 2e activation devient puissante et plus son plafond de dégâts monte (jusqu'à 2 paliers).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Après la 1re activation : statistiques de Bartz augmentées (niv. 1).\n• Temps d'attente de la 2e activation réduit (niv. 1).\n• La 2e activation consomme 1 segment de jauge en moins, débloqué au niveau d'entraînement 10.",
+     "image": "images/bartz/maitre-des-metiers-feu.webp"
+    },
+    {
+     "id": "c-lien-du-feu-ultime",
+     "type": "究極",
+     "categorie": "physique",
+     "nomJP": "究極炎のきずな",
+     "nomFR": "Lien du feu ultime",
+     "elements": [
+      "feu",
+      "neutre"
+     ],
+     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques physiques puissantes Feu + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Feu renforcée [重式] (effet fort).\n• Pendant un temps : plafond de dégâts +1 niveau.\n• Active les modes Ultime – Cœur, Technique et Corps.\n\nMODE ULTIME – CŒUR\n• Imprégnation Feu poussée à l'extrême (+20 %).\n• Quand Bartz utilise une compétence Magilame : attaque supplémentaire [Frappe du cœur – Bartz Feu] (1 fois max).\n• Temps d'attente des attaques physiques réduit de 10 %.\n\nMODE ULTIME – TECHNIQUE\n• La compétence exclusive du héros (plus bas) passe en version « Kai » : plus puissante, et son utilisation ne décompte pas son nombre d'utilisations.\n• Les compétences Magilame se lancent 1 fois de plus.\n\nMODE ULTIME – CORPS\n• PV max de Bartz +1500.\n• À sa prochaine action : barrière contre les altérations d'état (1 fois max).\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE DU CŒUR – BARTZ FEU (心撃・バッツ炎)\n• Une attaque physique Feu + non-élémentaire qui peut dépasser le plafond de dégâts.\n• Dégâts des compétences Magilame de Bartz augmentés pendant 3 tours (effet moyen).\n\nCOMPÉTENCE EXCLUSIVE RENFORCÉE (英雄専用アビリティ極化)\n• Éclat des quatre cristaux Kai (四晶の輝き改, école Magilame) : 5 attaques physiques Feu + Eau + Vent + Terre sur un ennemi. Après 3 utilisations : plus puissante, et plafond de dégâts +1 niveau.\n• Version normale, Éclat des quatre cristaux (四晶の輝き) : 5 attaques physiques Feu + Eau + Vent + Terre sur un ennemi.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.",
+     "image": "images/bartz/lien-du-feu-ultime.webp"
+    },
+    {
      "id": "c-epee-magique-radieuse-faille-terrestre",
      "type": "C神技",
      "categorie": "physique",
@@ -4695,17 +4758,32 @@
      "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques physiques puissantes Terre + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Terre renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau et mode Cristal.\n\nMODE CRISTAL (クリスタルモード)\n• Boost des compétences Terre, effet max : moyen.\n• Les compétences Terre se lancent 1 fois de plus.\n• Les compétences Terre ne décomptent pas leur nombre d'utilisations.\n• Les attaques percent la défense et la défense magique (effet moyen).\n• Quand Bartz utilise la Force du cristal : attaque supplémentaire [Frappe radieuse – Bartz Terre], selon les alliés de FF V en vie (2 fois max).\n\nFORCE DU CRISTAL I ET II (クリスタルフォース)\n• Sans temps d'attente : 6 attaques physiques spéciales Terre + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Dégâts des attaques physiques de Bartz augmentés pendant 2 tours (effet moyen).\n• Pendant 2 tours : les attaques percent la défense et la défense magique (effet fort).\n• La Force du cristal III devient utilisable après 3 actions.\n\nATTAQUE SUPPLÉMENTAIRE : FRAPPE RADIEUSE – BARTZ TERRE (光撃・バッツ地)\n• 0 ou 1 allié de FF V en vie : temps d'attente de Bartz réduit de 2 tours, et sa prochaine jauge ATB se remplit plus vite (1 fois).\n• 2 ou 3 : pareil, et plafond de dégâts +1 niveau pendant 2 tours.\n• 4 ou plus : pendant 2 tours, plafond de dégâts +1 niveau et aucun temps d'attente ; la prochaine jauge ATB se remplit instantanément (1 fois).\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : l'effet de la Force du cristal III n'est pas décrit."
     },
     {
-     "id": "c-eveil-de-l-eau",
-     "type": "D覚醒",
+     "id": "c-magilame-radieuse-flamme-ardente",
+     "type": "C神技",
      "categorie": "physique",
-     "nomJP": "覚醒水のめざめ",
-     "nomFR": "Éveil – Éveil de l'eau",
+     "nomJP": "耀光魔法剣・烈火",
+     "nomFR": "Magilame radieuse – Flamme ardente",
      "elements": [
-      "eau",
+      "feu",
       "neutre"
      ],
-     "image": "images/bartz/eveil-de-l-eau.webp",
-     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques physiques puissantes Eau + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Eau renforcée [重式], et plafond de dégâts +1 niveau.\n• Active le mode D-Éveil Magilame I [Bartz Eau] et la Résonance des souvenirs.\n• Bartz n'a aucun temps d'attente pendant 2 tours.\n\nMODE D-ÉVEIL MAGILAME I (avant la Dual Shift)\n• Boost des compétences Magilame, effet max : moyen.\n• Les compétences Magilame se lancent 2 fois de plus.\n• Chaque compétence Magilame équipée utilisée : attaque supplémentaire [D Danse magilame – Eau] (2 fois max).\n\nDUAL SHIFT\n• Fait passer Bartz en mode D-Éveil Magilame II (retire le mode I).\n• Durée du mode II selon le nombre d'actions faites depuis le mode I : 1 action → 3 tours, 2 → 3 tours, 3 → 2 tours, 4 → 1 tour, 5 et plus → icône barrée.\n\nMODE D-ÉVEIL MAGILAME II (après la Dual Shift)\n• Plafond de dégâts +1 niveau.\n• Boost des compétences Magilame, effet max : moyen.\n• Les compétences Magilame n'ont plus de temps d'attente.\n• Taux de critique à 100 %.\n• Chaque compétence Magilame utilisée : attaque supplémentaire [D Épée d'eau vive], selon le nombre d'alliés en Résonance du destin (天命の共鳴) encore en vie (2 fois max).\n\nATTAQUE SUPPLÉMENTAIRE : D DANSE MAGILAME – EAU (D魔法剣乱舞・水)\n• Attaque physique Eau + non-élémentaire sur un ennemi, qui peut dépasser le plafond de dégâts.\n\nATTAQUE SUPPLÉMENTAIRE : D ÉPÉE D'EAU VIVE (D流水の剣)\n• 0 à 2 alliés en Résonance du destin : attaque physique Eau + non-élémentaire sur un ennemi, qui peut dépasser le plafond de dégâts ; pendant 1 tour, les compétences Magilame de Bartz se lancent 1 fois de plus.\n• 3 ou plus : pendant 1 tour, les compétences Magilame de toute l'équipe se lancent 1 fois de plus.\n\nRÉSONANCE DES SOUVENIRS (記憶の共振)\n• Dégâts des compétences Magilame de Bartz +5 %.\n\nNE SE CUMULE PAS AVEC\nLes modes D-Éveil Magilame I et II [Bartz Eau] et le mode Éveil Magilame.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : 天命の共鳴 traduit « Résonance du destin » (ce qui l'active n'est pas dit) ; à partir de 5 actions, l'icône est barrée."
+     "effet": "Réservée à Bartz. Utilisable 1 fois.\n\nATTAQUE\n• 7 attaques physiques puissantes Feu + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant un temps : imprégnation Feu renforcée [重式].\n• Pendant un temps : plafond de dégâts +1 niveau et mode Cristal.\n\nMODE CRISTAL (クリスタルモード)\n• Boost des compétences Magilame, effet max : moyen.\n• Les compétences Magilame se lancent 1 fois de plus.\n• Les compétences Magilame ne décomptent pas leur nombre d'utilisations.\n• Les attaques percent la défense et la défense magique (effet moyen).\n\nFORCE DU CRISTAL I ET II (クリスタルフォース)\n• Sans temps d'attente : 6 attaques physiques spéciales Feu + non-élémentaire sur un ennemi, avec plafond de dégâts +1 niveau.\n• Pendant 2 tours : plafond de dégâts de Bartz +1 niveau, et son temps d'attente réduit de 2 tours.\n• Dégâts des attaques physiques augmentés pendant 2 tours (effet moyen).\n• Pendant 2 tours : les attaques percent la défense et la défense magique (effet fort).\n• La prochaine jauge ATB se remplit plus vite (1 fois).\n• La Force du cristal III devient utilisable après 3 actions.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Temps d'attente de la capacité réduit (niv. 1).\n• Dégâts de la capacité augmentés (niv. 1), débloqué au niveau d'entraînement 3.\n\nÀ VÉRIFIER : l'effet de la Force du cristal III n'est pas décrit.",
+     "image": "images/bartz/magilame-radieuse-flamme-ardente.webp"
+    },
+    {
+     "id": "c-porteur-des-elements",
+     "type": "LBOF",
+     "categorie": "physique",
+     "nomJP": "エレメントブリンガー",
+     "nomFR": "Porteur des éléments",
+     "elements": [
+      "vent",
+      "eau",
+      "feu",
+      "terre"
+     ],
+     "image": "images/bartz/porteur-des-elements.webp",
+     "effet": "Réservée à Bartz. Limit Break, utilisable 1 fois.\n\nATTAQUE\n• 4 attaques physiques ultra-puissantes Feu + Eau + Vent + Terre sur un ennemi : elles ignorent la défense, ont un taux de critique de 100 % et peuvent dépasser le plafond de dégâts.\n• Consomme de la jauge de Limite : la puissance dépend de la quantité de jauge consommée.\n\nBONUS D'ENTRAÎNEMENT (超錬)\n• Effet de la jauge de Limite augmenté (niv. 1).\n• Temps d'attente de la Limit Break réduit (niv. 1)."
     }
    ]
   },
